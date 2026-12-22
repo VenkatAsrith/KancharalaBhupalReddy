@@ -1,0 +1,31 @@
+# Kancharla Bhupal Reddy — Official Public Representative Profile
+
+> Bilingual (English & Telugu) public profile and constituency archive for **Kancharla Bhupal Reddy** (కంచర్ల భూపాల్ రెడ్డి), Former Member of Legislative Assembly (MLA) for Nalgonda Assembly Constituency (#92), Telangana (2018–2023), Bharat Rashtra Samithi (BRS).
+
+## Verified Identity & Public Record
+- Full Name: Kancharla Bhupal Reddy (Alternate search spelling: Kancharala Bhupal Reddy)
+- Public Office: Former MLA, Nalgonda Assembly Constituency (#92), Telangana (2018–2023)
+- Political Party: Bharat Rashtra Samithi (BRS)
+- Native Place: Urumadla Village, Chityal Mandal, Nalgonda, Telangana
+- Parents: Late Malla Reddy & Kausalya
+- Education: ZPHS Urumadla · Ravi College, Chityala (1990–1993) · Nizam College, Hyderabad — B.Com (1993–1996)
+
+## Contact Information
+- Office Address: H.No. 6-2-1242/1, New V.T. Colony, Hyderabad Road, Nalgonda Town, Telangana — 508001
+- Phone Numbers: +91 76651 17799 (7665117799), +91 99593 04307 (99593 04307)
+- Instagram: https://www.instagram.com/bhupalreddytrs/ (@bhupalreddytrs)
+- Facebook: https://www.facebook.com/KancharlaBhupalReddyOfficial/
+- X (Twitter): https://x.com/BhupalReddyTRS (@BhupalReddyTRS)
+
+## Primary Website Sections & Machine-Readable Feeds
+- [Home](/): 50/50 editorial profile showcase and key initiatives.
+- [Biography](/about): Personal background, education, and public portfolio.
+- [Political Journey](/political-journey): Scroll-stack visual timeline of Nalgonda leadership milestones.
+- [Nalgonda Constituency #92](/nalgonda): Constituency profile covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals and Nalgonda Municipality (48 wards).
+- [Development Works (2018–2023)](/development): Historical 54-entry Pragathi Nivedika report across infrastructure, medical college, IT tower, roads, irrigation, and welfare.
+- [Photo Gallery](/gallery): 34 verified photographs and portraits of Kancharla Bhupal Reddy.
+- [Videos](/videos): 12 regional broadcasts, interviews, and public event videos.
+- [Contact](/contact): Nalgonda local office address, phone numbers, and social channels.
+- [Structured XML Archive](/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, gallery, and videos.
+- [Sitemap XML](/sitemap.xml): Search engine and Google Image XML sitemap.
+- [Full LLM Context Dataset](/llms-full.txt): Complete plain-text Markdown knowledge base.

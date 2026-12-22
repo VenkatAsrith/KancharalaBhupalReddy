@@ -1,0 +1,361 @@
+# Kancharla Bhupal Reddy — Official Public Representative Profile
+
+> Bilingual (English & Telugu) public profile and constituency archive for **Kancharla Bhupal Reddy** (కంచర్ల భూపాల్ రెడ్డి), Former Member of Legislative Assembly (MLA) for Nalgonda Assembly Constituency (#92), Telangana (2018–2023), Bharat Rashtra Samithi (BRS).
+
+## Verified Identity & Public Record
+- Full Name: Kancharla Bhupal Reddy (Alternate search spelling: Kancharala Bhupal Reddy)
+- Public Office: Former MLA, Nalgonda Assembly Constituency (#92), Telangana (2018–2023)
+- Political Party: Bharat Rashtra Samithi (BRS)
+- Native Place: Urumadla Village, Chityal Mandal, Nalgonda, Telangana
+- Parents: Late Malla Reddy & Kausalya
+- Education: ZPHS Urumadla · Ravi College, Chityala (1990–1993) · Nizam College, Hyderabad — B.Com (1993–1996)
+
+## Contact Information
+- Office Address: H.No. 6-2-1242/1, New V.T. Colony, Hyderabad Road, Nalgonda Town, Telangana — 508001
+- Phone Numbers: +91 76651 17799 (7665117799), +91 99593 04307 (99593 04307)
+- Instagram: https://www.instagram.com/bhupalreddytrs/ (@bhupalreddytrs)
+- Facebook: https://www.facebook.com/KancharlaBhupalReddyOfficial/
+- X (Twitter): https://x.com/BhupalReddyTRS (@BhupalReddyTRS)
+
+## Primary Website Sections & Machine-Readable Feeds
+- [Home](/): 50/50 editorial profile showcase and key initiatives.
+- [Biography](/about): Personal background, education, and public portfolio.
+- [Political Journey](/political-journey): Scroll-stack visual timeline of Nalgonda leadership milestones.
+- [Nalgonda Constituency #92](/nalgonda): Constituency profile covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals and Nalgonda Municipality (48 wards).
+- [Development Works (2018–2023)](/development): Historical 54-entry Pragathi Nivedika report across infrastructure, medical college, IT tower, roads, irrigation, and welfare.
+- [Photo Gallery](/gallery): 34 verified photographs and portraits of Kancharla Bhupal Reddy.
+- [Videos](/videos): 12 regional broadcasts, interviews, and public event videos.
+- [Contact](/contact): Nalgonda local office address, phone numbers, and social channels.
+- [Structured XML Archive](/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, gallery, and videos.
+- [Sitemap XML](/sitemap.xml): Search engine and Google Image XML sitemap.
+- [Full LLM Context Dataset](/llms-full.txt): Complete plain-text Markdown knowledge base.
+
+---
+
+## Historical Pragathi Nivedika (2018–2023) — Documented Constituency Initiatives
+
+### Government Medical College near SLBC (Healthcare — Near SLBC, Nalgonda)
+- English: Government Medical College near SLBC.
+- Telugu: ప్రభుత్వ మెడికల్ కళాశాల SLBC దగ్గర (శరవేగంగా నిర్మాణం పూర్తి కావోస్తుంది.)
+- Status: Nearing Completion
+
+### Nalgonda IT Tower (Public Institutions — Nalgonda Town)
+- English: IT Tower — Construction completed and being inaugurated.
+- Telugu: IT టవర్ తో నిర్మాణం పూర్తి అయి ప్రారంభోత్సవం జరుగుతుంది.
+- Status: Completed / Inauguration
+
+### Nalgonda Kalabharati Auditorium (Public Institutions — Nalgonda)
+- English: Construction of Nalgonda Kalabharati — Ready for foundation stone laying.
+- Telugu: నల్లగొండ కళాభారతి నిర్మాణం కొరకు తో శంకుస్థాపనకు సిద్ధంగా ఉన్నది.
+- Status: Ready for Foundation Stone
+
+### NAM BT Road: Polytechnic College to Udaya Samudram (Roads and Transportation — Polytechnic College to Udaya Samudram)
+- English: NAM BT Road from Polytechnic College to Udaya Samudram sanctioned and under construction.
+- Telugu: పాలిటెక్నిక్ కళాశాల నుండి ఉదయ సముద్రం వరకు NAM BT రోడ్ ు మంజూరు అయి, నిర్మాణ దశలో ఉన్నది.
+- Status: Under Construction
+
+### Vallabharao Cheruvu Tank Beautification (ULB) (Irrigation — Vallabharao Cheruvu, Nalgonda)
+- English: Beautification of Vallabharao Cheruvu (Tank) under ULB — Completed.
+- Telugu: వల్లభరావు చెరువు సుందరీకరణ - ULB తో పూర్తి అయినవి.
+- Status: Completed
+
+### Udaya Samudram Tank Bund Widening & Beautification (Irrigation — Udaya Samudram / Panagal)
+- English: Udaya Samudram Tank Bund widening and beautification sanctioned and ready for foundation stone laying.
+- Telugu: ఉదయసముద్రం ట్యాంక్ బండ్ వెడల్పు మరియు సుందరీకరణ తో నిధులు మంజూరు అయి, శంకుస్థాపనకు సిద్ధంగా ఉన్నది.
+- Status: Ready for Foundation Stone
+
+### CC Roads & Drains across 48 Municipal Wards (LRS & General Fund) (Drainage and Underground Drainage — 48 Wards, Nalgonda Municipality)
+- English: Construction of CC roads and drainages across 48 wards from LRS funds and General Fund — Completed.
+- Telugu: LRS నిధులు & జనరల్ ఫండ్ నుండి సిసి మరియు డ్రైనేజిల నిర్మాణం (48 వార్డులలో) - పూర్తి చేయడం జరిగింది.
+- Status: Completed
+
+### Underground Drainage (UGD) Regularization (Drainage and Underground Drainage — Nalgonda Town)
+- English: Streamlining and regularization of Underground Drainage (UGD) — In final stage of construction.
+- Telugu: భూగర్భ మురికి కాలువల (UGD) క్రమబద్దీకరణ తో నిర్మాణ తుది దశలో ఉన్నది.
+- Status: Final Stage
+
+### Sanctioned UGD, Storm Water & Internal Roads Package (Drainage and Underground Drainage — Nalgonda Town)
+- English: Sanctioned allocations for Underground Drainage (UGD), for Storm Water drainage, and for internal roads construction.
+- Telugu: అండర్ గ్రౌండ్ డ్రైనేజీ (UGD) కోసం, స్ట్రామ్ వాటర్ కోసం, అంతర్గత రోడ్ల నిర్మాణం కొరకు మంజూరు చేయబడినవి.
+- Status: Sanctioned
+
+### CM Relief Fund (CMRF & LOC) Assistance & Constituency Overview (Welfare and Public Assistance — Nalgonda Constituency)
+- English: Out of 8,700 CMRF & LOC applications forwarded, 6,970 beneficiaries received with remaining cases under review. (Brochure also appends statement that works were undertaken in Nalgonda constituency from 2018–2023.)
+- Telugu: ముఖ్యమంత్రి సహాయనిధి నుండి నేటి వరకు 8700 ల CMRF & LOC దరఖాస్తులు పంపగా 6970 మంది లబ్దిదారులు లబ్ది పొందారు. మరియు మిగతావి పరిశీలనలో ఉన్నవి. 2018 సంవత్సరము నుండి నేటి వరకు నల్లగొండ నియోజకవర్గ అభివృద్ధికై పనులు చేయనైనవి.
+- Status: Disbursed / Under Review
+
+### Village Internal CC Roads under SDF (Rural Development — Villages in Nalgonda Constituency)
+- English: Village internal CC roads completed through Special Development Fund (SDF).
+- Telugu: SDF నిధుల ద్వారాతో గ్రామ అంతర్గత సిసి రోడ్లు పూర్తి అయినవి.
+- Status: Completed
+
+### Rural Roads under MGNREGS (Rural Development — Rural Areas, Nalgonda Constituency)
+- English: Rural roads completed through MGNREGS funds.
+- Telugu: MGNREGS నిధుల ద్వారాతో గ్రామీణ రోడ్లు పూర్తి చేయడం జరిగింది.
+- Status: Completed
+
+### Kalyana Lakshmi & Shaadi Mubarak Beneficiary Assistance (Welfare and Public Assistance — Nalgonda Constituency)
+- English: Under Kalyana Lakshmi and Shaadi Mubarak schemes, 54 Lakh 64 Thousand distributed to 10,253 beneficiaries.
+- Telugu: కళ్యాణ లక్ష్మి, షాది ముబారఖ్ పథకం క్రింద 10,253 లబ్దిదారులకు 54 లక్షల 64 వేలు అందజేత.
+- Status: Disbursed
+
+### Integrated Shopping Complex & Veg/Non-Veg Markets (Municipal Infrastructure — Nalgonda Town)
+- English: Integrated shopping complex, beat market, and vegetarian & non-vegetarian markets completed.
+- Telugu: సమీకృత దుకాణాల సముదాయం, బీట్ మార్కెట్ శాఖాహారం మరియు మాంసాహారం మార్కెట్ నిర్మాణం పూర్తి అయినవి.
+- Status: Completed
+
+### Urban Bypass & Collectorate Link Roads (Roads and Transportation — Marriguda Bypass, SLN Colony, Munugode Bypass, Peddabanda–Collectorate)
+- English: Hyderabad Road to Marriguda Bypass (2.6 km), SLN Colony Bypass to Munugode Bypass (1.3 km), long-pending Vidya Bharati School to Indira Gandhi Statue bypass road, and Peddabanda to Collectorate (0.7 km) — total work completed.
+- Telugu: హైదరాబాద్ రోడ్ నుండి మర్రిగూడ బైపాస్ 2.6 కి.మీ. SLN కాలనీ బైపాస్ నుండి మునుగోడ్ బైపాస్ వరకు 1.3 కి.మీ. విద్యా భారతి స్కూల్ నుండి ఇందిరా గాంధీ విగ్రహం వరకు బైపాస్ రోడ్ గత 20 సంవత్సరాలుగా పెండింగ్లో ఉన్నది, పెద్దబండ నుండి కలెక్టరేట్ వరకు (0.7 కి.మీ) - మొత్తంతో పని పూర్తి అయినది.
+- Status: Completed
+
+### Nagarjuna Government College (NG College) Modern Building (Education — Nagarjuna Government College, Nalgonda)
+- English: Modern building construction for Nagarjuna Government College; Phase 1 completed and Phase 2 under construction.
+- Telugu: ప్రతిష్టాత్మక నాగార్జున కళాశాల అధునాతన వసతులతో భవన నిర్మాణం మొదటి దశ నిర్మాణం పూర్తి అయి 2వ దశ నిర్మాణంలో ఉంది.
+- Status: Phase 1 Completed / Phase 2 Under Construction
+
+### Marrigudem Bypass Road Flyover (Roads and Transportation — Marrigudem Bypass Road)
+- English: Flyover construction on Marrigudem Bypass Road.
+- Telugu: మర్రిగూడెం బైపాస్ రోడ్డు పై ఓవర్ నిర్మాణం (నిర్మాణ దశలో ఉన్నది).
+- Status: Under Construction
+
+### R&B District Office Building (Public Institutions — Nalgonda)
+- English: Roads & Buildings (R&B) District Office, under construction.
+- Telugu: R & B జిల్లా కార్యాలయం నిర్మాణ దశలో ఉన్నది.
+- Status: Under Construction
+
+### R&B Guest House (Public Institutions — Nalgonda)
+- English: Roads & Buildings (R&B) Guest House, under construction.
+- Telugu: R & B అతిథి గృహం నిర్మాణ దశలో ఉన్నది.
+- Status: Under Construction
+
+### Town & Village CC Roads — Phase 1 (SDF) (Roads and Transportation — Nalgonda Town & Villages)
+- English: Phase 1 CC road construction in town and villages completed from SDF funds.
+- Telugu: SDF నిధుల నుండితో పట్టణ మరియు గ్రామాల్లో సిసి రోడ్ల నిర్మాణం మొదటి విడత పూర్తి అయినవి.
+- Status: Completed
+
+### Villages & Mandal Headquarters CC Roads — Phase 2 (SDF) (Rural Development — Villages & Mandal Headquarters)
+- English: Phase 2 CC road construction in villages and mandal headquarters completed from SDF funds.
+- Telugu: SDF నిధుల నుండితో గ్రామాలు, మండల కేంద్రాల్లో సిసి రోడ్ల నిర్మాణం రెండవ విడత నిర్మాణం పూర్తి అయినవి.
+- Status: Completed
+
+### Town Storm / Flood Water Drains (SDF) (Drainage and Underground Drainage — Nalgonda Town)
+- English: Construction of storm/flood water drains in Nalgonda town from SDF funds.
+- Telugu: SDF నిధుల నుండి పట్టణంలో వరద నీటి కాలువల నిర్మాణం (నిర్మాణం చివరి దశలో ఉన్నది).
+- Status: Final Stage
+
+### New Bridge over Mamidala Vagu (Roads and Transportation — Mamidala Vagu)
+- English: New bridge across Mamidala Vagu stream.
+- Telugu: మామిడాల వాగుపై నూతన బ్రిడ్జి (నిర్మాణం పూర్తి కావోస్తుంది).
+- Status: Nearing Completion
+
+### 4-Lane Road: Kesharajupalli to Anishetti Duppalapalli (Roads and Transportation — Kesharajupalli to Anishetti Duppalapalli)
+- English: 4-lane road construction from Kesharajupalli to Anishetti Duppalapalli completed.
+- Telugu: కేశరాజుపల్లి నుండి అనిశెట్టి దుప్పలపల్లి వరకు 4 లేన్ల రోడ్డు నిర్మాణం పూర్తి అయింది.
+- Status: Completed
+
+### Road Widening & Beautification: Vivekananda Statue to Collectorate (Roads and Transportation — Swami Vivekananda Statue to Collector's Office)
+- English: Road widening and beautification from Swami Vivekananda Statue to the Collector's Office.
+- Telugu: స్వామి వివేకానంద విగ్రహం నుండి కలెక్టర్ ఆఫీసు వరకు రోడ్డు వెడల్పు మరియు సుందరీకరణ (పనులు చివరిదశలో ఉన్నవి).
+- Status: Final Stage
+
+### Town Junction Beautification — Phase 1 & 2 (Municipal Infrastructure — Nalgonda Town Junctions)
+- English: Beautification works at town road junctions Phase 1 & 2 — Completed.
+- Telugu: పట్టణ జంక్షన్ రోడ్ల వద్ద సుందరీకరణ ఫేజ్ -1 & 2 నిర్మాణాలు పూర్తి అయినవి.
+- Status: Completed
+
+### 6-Lane & 4-Lane Arterial Roads and Median Lighting (Roads and Transportation — DEO Office – Collectorate – Kesharajupalli – Sagar Junction – Kathalagudem)
+- English: 6-lane road from DEO Office to Collectorate, median central lighting from Collectorate to Kesharajupalli, and 4-lane road from Sagar Junction to Kathalagudem works in progress.
+- Telugu: DEO కార్యాలయం నుండి కలెక్టరేట్ వరకు 6 లేన్ల రోడ్డు. కలెక్టరేట్ నుండి కేశరాజుపల్లి వరకు మీడియన్ సెంట్రల్ లైటింగ్, సాగర్ జంక్షన్ నుండి కతాలగూడెం వరకు 4 లేన్ల రోడ్డు పనులు పురోగతిలో ఉన్నవి.
+- Status: In Progress
+
+### NH 4-Lane Road (Udaya Samudram–SLBC) & Indira Gandhi Junction Flyover (Roads and Transportation — Udaya Samudram to SLBC / Indira Gandhi Statue Junction)
+- English: 4-lane National Highway road from Udaya Samudram to SLBC under construction; highway flyover at Indira Gandhi statue completed.
+- Telugu: ఉదయ సముద్రం నుండి SLBC వరకు జాతీయ రహదారి 4 లేన్ల రోడ్డు నిర్మాణ దశలో ఉన్నది. ఇందిరా గాంధీ బొమ్మ వద్ద హైవే పై ఫ్లై ఓవర్ పూర్తి అయింది.
+- Status: Flyover Completed / Road Under Construction
+
+### Welcome Arches (Swagatha Thoranalu) at 6 Locations (Municipal Infrastructure — 6 Locations in Nalgonda)
+- English: Construction of 6 welcome arches (Swagatha Thoranalu) across entry points — Completed.
+- Telugu: స్వాగత తోరణాలు - 6 ప్రదేశాల్లో పని పూర్తి అయినది.
+- Status: Completed
+
+### Foot Overbridges at IT Hub, Bus Stand & Clock Tower (Roads and Transportation — IT Hub, Bus Stand, Clock Tower Center)
+- English: Foot overbridge construction near IT Hub, Bus Stand, and Gadiyaram (Clock Tower) Center, in tender process.
+- Telugu: పట్టణంలో ఐటి హబ్, బస్టాండ్, గడియారం సెంటర్ల వద్ద ఫుట్ ఓవర్ బ్రిడ్జి నిర్మాణం టెండర్ ప్రక్రియలో ఉంది.
+- Status: Tender Process
+
+### Installation of Bronze Statues at Major Junctions (Municipal Infrastructure — Marriguda Bypass, NG College, DEO Office, Bus Stand, Sagar X Road, Collectorate)
+- English: Installation of bronze statues: Gautama Buddha (Marriguda Bypass), Babu Jagjivan Ram (NG College), Dr. B.R. Ambedkar (DEO Office), Subhash Chandra Bose (Bus Stand) completed; Sardar Vallabhbhai Patel (Sagar X Road), Dr. APJ Abdul Kalam (Collectorate Junction) and others under construction.
+- Telugu: కాంస్య విగ్రహాల ఏర్పాటు - మర్రిగూడ బైపాస్ (గౌతమ బుద్ధ విగ్రహం), ఎన్.జి. కళాశాల (బాబు జగ్జీవన్ రామ్ విగ్రహం), డిఇఓ కార్యాలయం డా॥ బి.ఆర్. అంబేద్కర్ విగ్రహం, బస్టాండ్ (సుభాష్ చంద్రబోస్ విగ్రహం) పూర్తి అయినవి. సాగర్ X రోడ్ (సర్దార్ వల్లభాయ్ పటేల్ విగ్రహం), కలెక్టరేట్ జంక్షన్ డా॥ APJ అబ్దుల్ కలాం విగ్రహం మొ॥నవి నిర్మాణ దశలో ఉన్నవి.
+- Status: Partially Completed / Under Construction
+
+### CC Roads: I-Town Police Station to Pathabasthi Phool Idgah (Roads and Transportation — I-Town Police Station to Pathabasthi Phool Idgah)
+- English: CC road works from I-Town Police Station to Old City Phool Idgah completed.
+- Telugu: I- టౌన్ పోలీస్ స్టేషన్ నుండి పాతబస్తీ ఫూల్ ఈద్గా వరకుతో సి.సి. రోడ్ల పనులు పూర్తి అయినవి.
+- Status: Completed
+
+### Rythu Bazaar near Govt. Boys Junior College (Agriculture — Near Govt. Boys Junior College, Nalgonda)
+- English: Rythu Bazaar (farmers' market) near Government Boys Junior College — Construction completed.
+- Telugu: ప్రభుత్వ బాలుర జూనియర్ కాలేజ్ వద్ద రైతు బజార్ నిర్మాణం పూర్తి అయింది.
+- Status: Completed
+
+### Vaikunthadhamam (Hindupur) (Municipal Infrastructure — Hindupur, Nalgonda)
+- English: Vaikunthadhamam (crematorium) at Hindupur, construction nearing completion.
+- Telugu: వైకుంఠధామం (హిందూపూర్) నిర్మాణం పూర్తి కావస్తుంది.
+- Status: Nearing Completion
+
+### Nilagiri Urban Oxygen Park at Cherlapally (Municipal Infrastructure — Cherlapally, Nalgonda)
+- English: Nilagiri Urban Oxygen Park near Cherlapally — Construction completed.
+- Telugu: నీలగిరి అర్బన్ ఆక్సిజన్ పార్క్ నిర్మాణం చర్లపల్లి వద్ద నిర్మాణం పూర్తి అయినది.
+- Status: Completed
+
+### Renovation of Rajiv and Ramnagar Parks (Municipal Infrastructure — Rajiv Park & Ramnagar Park, Nalgonda)
+- English: Renovation of Rajiv Park and Ramnagar Park — Completed.
+- Telugu: రాజీవ్ మరియు రాంనగర్ పార్కుల నవీకరణ పూర్తి అయినవి.
+- Status: Completed
+
+### Indoor Stadium & Swimming Pool Reconstruction (Other Infrastructure — Nalgonda Town)
+- English: Reconstruction and renovation works of Indoor Stadium and Swimming Pool — Completed.
+- Telugu: ఇండోర్ స్టేడియం, స్విమ్మింగ్ పూల్ పునఃనిర్మాణ పనులు తో పూర్తి అయినవి.
+- Status: Completed
+
+### Town Graveyard Development (Municipal Infrastructure — Nalgonda Town)
+- English: Town Graveyard works completed.
+- Telugu: పట్టణ గ్రేవ్ యార్డ్ తో పూర్తి అయినవి.
+- Status: Completed
+
+### Town Internal Parks (Municipal Infrastructure — Nalgonda Town)
+- English: Town internal neighborhood parks completed.
+- Telugu: పట్టణ అంతర్గత పార్కులు పూర్తి అయినవి.
+- Status: Completed
+
+### 60 Open Gyms across Nalgonda Town (Municipal Infrastructure — 60 Locations, Nalgonda Town)
+- English: Establishment of open-air gyms at 60 designated locations across town — Completed.
+- Telugu: పట్టణంలో 60 నిర్దేశిత ప్రాంతాలలో బహిరంగ జిమ్ల ఏర్పాటు తో పూర్తి అయినవి.
+- Status: Completed
+
+### Permanent Helipad near Collectorate (Other Infrastructure — Near Collector's Office, Nalgonda)
+- English: Permanent helipad construction near the Collector's Office, under construction.
+- Telugu: కలెక్టర్ ఆఫీస్ దగ్గర శాశ్వత హెలిప్యాడ్ నిర్మాణం నిర్మాణ దశలో ఉన్నది.
+- Status: Under Construction
+
+### Underground Drain: Balaji Colony to Collectorate (Drainage and Underground Drainage — Balaji Colony to Collectorate)
+- English: Underground drainage construction from Balaji Colony to Collectorate, under construction.
+- Telugu: బాలాజీ కాలనీ నుండి కలెక్టరేట్ వరకు భూగర్భ మురికి కాలువ నిర్మాణం నిర్మాణ దశలో ఉంది.
+- Status: Under Construction
+
+### DMFT Sanitation Vehicles & Rural Civil Works (Rural Development — Nalgonda Town & Rural Areas)
+- English: Autos and tractors for Nalgonda town, plus CC roads, culverts, and check dams in rural areas via DMFT funds — Completed.
+- Telugu: DMFT నిధుల నుండి నల్లగొండ పట్టణానికి ఆటోలు & ట్రాక్టర్లు. గ్రామీణ ప్రాంతాలలో సిసి రోడ్లు, కల్వర్టులు, డ్యామ్ ల నిర్మాణం తో పూర్తి అయినవి.
+- Status: Completed
+
+### Pattana Pragathi Sanitation & Civic Vehicles (Municipal Infrastructure — Nalgonda Municipality)
+- English: Procurement of Mahaprasthanam vehicles, dozers, and sweeping machines using Pattana Pragathi funds.
+- Telugu: పట్టణ ప్రగతి నిధుల నుండి మహాప్రస్థానం వాహనాలు, డోజర్లు, స్వీపింగ్ మెషన్లు తో సమకూర్చడం జరిగింది.
+- Status: Completed
+
+### 31 Gram Panchayat Buildings (Rural Development — 31 Gram Panchayats, Nalgonda Constituency)
+- English: sanctioned for construction of 31 Gram Panchayat office buildings.
+- Telugu: 31 గ్రామ పంచాయతీల బిల్డింగ్ నిర్మాణాల కోసం మంజూరు చేయడం జరిగింది.
+- Status: Sanctioned
+
+### Community Halls, GP Compound Walls & Formation Roads (Rural Development — Nalgonda Constituency)
+- English: sanctioned for community halls, Gram Panchayat compound walls, and formation roads across the constituency; under construction.
+- Telugu: నియోజకవర్గంలోని కమ్యూనిటీ హాళ్లు, గ్రామ పంచాయతీల ప్రహారీలు, ఫార్మేషన్ రోడ్ల కొరకు మంజూరు చేసి నిర్మాణ దశలో ఉన్నవి.
+- Status: Under Construction
+
+### Christian Graveyard at Vinayaka Nagar (Municipal Infrastructure — Vinayaka Nagar, Nalgonda)
+- English: Christian Graveyard development at Vinayaka Nagar, in tender process.
+- Telugu: క్రిస్టియన్ గ్రేవ్ యార్డ్ వినాయక నగర్ టెండర్ ప్రక్రియలో ఉన్నది.
+- Status: Tender Process
+
+### Muslim Graveyard near Idgah (Municipal Infrastructure — Near Idgah, Nalgonda)
+- English: Muslim Graveyard development near Idgah, in tender process.
+- Telugu: ముస్లిం గ్రేవ్ యార్డ్ ఈద్గా వద్ద టెండర్ ప్రక్రియలో ఉన్నది.
+- Status: Tender Process
+
+### Vaikunthadhamams (Gollaguda & Polytechnic College) (Municipal Infrastructure — Gollaguda & Polytechnic College, Nalgonda)
+- English: Vaikunthadhamams at Gollaguda and Polytechnic College, under construction.
+- Telugu: వైకుంఠదామాలు (గొల్లగూడ, పాలిటెక్నిక్ కళాశాల) నిర్మాణ దశలో ఉన్నవి.
+- Status: Under Construction
+
+### Mekala Abhinav Outdoor Stadium Upgradation (Other Infrastructure — Mekala Abhinav Outdoor Stadium, Nalgonda)
+- English: Upgradation works for Mekala Abhinav Outdoor Stadium — Proposals.
+- Telugu: మేకల అభినవ్ అవుట్డోర్ స్టేడియం ఉన్నతీకరణ పనులు తో ప్రతిపాదనలు (టెండర్ ప్రక్రియలో ఉన్నది).
+- Status: Tender Process
+
+### Rythu Bandhu Farm Investment Support (2018 Yasangi – 9 Installments) (Agriculture — Nalgonda Constituency)
+- English: Under Rythu Bandhu from Yasangi 2018 across 9 installments to 59,435 farmers:printed in brochure (printed figure preserved verbatim; requires primary treasury verification).
+- Telugu: రైతు బంధు ద్వారా 2018 యాసంగి నుండి 9 విడతలకు గాను 59435 మంది రైతులకు పంపిణీ చేయడం జరిగింది.
+- Status: Disbursed
+
+### Rythu Bima Farmer Insurance Payouts (Agriculture — Nalgonda Constituency)
+- English: Under Rythu Bima, distributed to 544 beneficiary farmer families ( per family).
+- Telugu: రైతు భీమా ద్వారా లబ్ది పొందిన 544 మంది రైతు కుటుంబాలకు 20 లక్షలు అందజేత.
+- Status: Disbursed
+
+### BRS Party Insurance Wing Assistance (Welfare and Public Assistance — Nalgonda Constituency)
+- English: From BRS Party Insurance Wing, distributed to 45 affected beneficiaries ( per beneficiary).
+- Telugu: బిఆర్ఎస్ పార్టీ ఇన్సూరెన్స్ విభాగం నుండి 45 మంది బాధిత లబ్దిదారులకు అందజేత.
+- Status: Disbursed
+
+### Mana Ooru – Mana Badi School Infrastructure (67 Schools) (Education — 67 Schools, Nalgonda Constituency)
+- English: School infrastructure creation and beautification across 67 schools in Nalgonda constituency under 'Mana Ooru - Mana Badi' at a printed expenditure.
+- Telugu: నల్లగొండ నియోజకవర్గంలోని 67 పాఠశాలలకు గాను "మన ఊరు - మన బడి" పథకం ద్వారా పాఠశాలల మౌళిక వసతుల కల్పన మరియు సుందరీకరణ.
+- Status: Undertaken / Completed
+
+---
+
+## Photo Gallery (34 Items)
+
+- **Kancharla Bhupal Reddy — Official Portrait** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg`): Kancharla Bhupal Reddy, Former MLA of Nalgonda Assembly Constituency, Telangana.
+- **Presenting Bouquet to K. Chandrashekar Rao with Jagadish Reddy** (`/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-jagadish-reddy.jpg`): Kancharla Bhupal Reddy greeting BRS President K. Chandrashekar Rao alongside G. Jagadish Reddy.
+- **Receiving BRS Constituency Authorization from KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-b-form-jagadish-reddy.jpg`): Kancharla Bhupal Reddy receiving official BRS party nomination papers from K. Chandrashekar Rao in the presence of G. Jagadish Reddy.
+- **Kancharla Bhupal Reddy & K.T. Rama Rao Reviewing Constituency Notes** (`/images/gallery/kancharla-bhupal-reddy-ktr-stage-discussion-nalgonda.jpg`): Kancharla Bhupal Reddy and BRS Working President K.T. Rama Rao reviewing constituency documents together on stage.
+- **Kancharla Bhupal Reddy with KCR & BRS Leadership** (`/images/gallery/kancharla-bhupal-reddy-kcr-leadership-meeting-telangana.jpg`): Kancharla Bhupal Reddy with K. Chandrashekar Rao and party leaders during a leadership meeting.
+- **Briefing KCR on Nalgonda Constituency Representations** (`/images/gallery/kancharla-bhupal-reddy-kcr-petition-review-nalgonda.jpg`): K. Chandrashekar Rao reviewing Nalgonda Constituency representations submitted by Kancharla Bhupal Reddy alongside G. Jagadish Reddy.
+- **With K.T. Rama Rao at Nalgonda Public Event** (`/images/gallery/kancharla-bhupal-reddy-ktr-campaign-stage-nalgonda.jpg`): Kancharla Bhupal Reddy greeting BRS Working President K.T. Rama Rao on stage during a Nalgonda public outreach programme.
+- **Kancharla Bhupal Reddy with K. Chandrashekar Rao** (`/images/gallery/kancharla-bhupal-reddy-kcr-official-portrait-telangana.jpg`): Official photograph of Kancharla Bhupal Reddy alongside former Chief Minister and BRS President K. Chandrashekar Rao.
+- **Walking with K. Chandrashekar Rao in Party Scarves** (`/images/gallery/kancharla-bhupal-reddy-kcr-trs-corridor-walk.jpg`): Kancharla Bhupal Reddy walking alongside BRS President K. Chandrashekar Rao in ceremonial TRS scarves.
+- **Greeting K. Chandrashekar Rao on Nalgonda Sabha Stage** (`/images/gallery/kancharla-bhupal-reddy-kcr-stage-greeting-nalgonda.jpg`): Kancharla Bhupal Reddy respectfully greeting K. Chandrashekar Rao on stage at a Nalgonda public meeting.
+- **Alongside KCR During Public Address in Nalgonda** (`/images/gallery/kancharla-bhupal-reddy-kcr-podium-address-nalgonda.jpg`): Kancharla Bhupal Reddy standing behind K. Chandrashekar Rao as he addresses a public gathering from the podium.
+- **Nalgonda BRS Leaders Meeting with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-brs-leaders-meeting.jpg`): Kancharla Bhupal Reddy and Nalgonda BRS leaders meeting with K. Chandrashekar Rao.
+- **With KCR & Telangana Party Leadership** (`/images/gallery/kancharla-bhupal-reddy-kcr-group-portrait-nalgonda.jpg`): Kancharla Bhupal Reddy posing alongside K. Chandrashekar Rao and party leaders.
+- **BRS Leadership Tribute — KCR, KTR & Kancharla Bhupal Reddy** (`/images/gallery/kancharla-bhupal-reddy-kcr-ktr-poster-nalgonda.jpg`): BRS graphic featuring K. Chandrashekar Rao and Kancharla Bhupal Reddy with K.T. Rama Rao and party leadership.
+- **Kancharla Bhupal Reddy Honoured at Community Event** (`/images/gallery/kancharla-bhupal-reddy-ceremonial-shawl-nalgonda.jpg`): Kancharla Bhupal Reddy felicitated with a ceremonial shawl during community celebrations in Nalgonda.
+- **Kancharla Bhupal Reddy — Constituency Field Portrait** (`/images/gallery/kancharla-bhupal-reddy-outdoor-portrait-nalgonda.jpg`): Outdoor portrait of Kancharla Bhupal Reddy in white shirt during constituency activities.
+- **Indoor Reception with KCR and Senior Leaders** (`/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-indoors-telangana.jpg`): Kancharla Bhupal Reddy alongside K. Chandrashekar Rao during an indoor reception.
+- **Kancharla Bhupal Reddy Warm Interaction with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-warm-meeting-telangana.jpg`): BRS President K. Chandrashekar Rao warmly greeting Kancharla Bhupal Reddy.
+- **Kancharla Bhupal Reddy Greeting K.T. Rama Rao** (`/images/gallery/kancharla-bhupal-reddy-ktr-handshake-nalgonda.jpg`): Kancharla Bhupal Reddy shaking hands with BRS Working President K.T. Rama Rao during a party leadership meeting.
+- **Kancharla Bhupal Reddy — Nalgonda Medical College & IT Hub Showcase** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-medical-college-it-hub.jpg`): Kancharla Bhupal Reddy featured alongside Nalgonda Government Medical College and Nalgonda IT Hub infrastructure milestones.
+- **Kancharla Bhupal Reddy — Na Nalgonda Na Badhyatha** (`/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg`): Kancharla Bhupal Reddy campaign portrait featuring the Telugu message "Na Nalgonda Na Badhyatha" (My Nalgonda, My Responsibility).
+- **Kancharla Bhupal Reddy — Peoples Leader Portrait** (`/images/gallery/kancharla-bhupal-reddy-peoples-leader-nalgonda.jpg`): Kancharla Bhupal Reddy wearing traditional white shirt and ceremonial pink and gold shawl.
+- **Kancharla Bhupal Reddy — Supporter Tribute Artwork** (`/images/gallery/kancharla-bhupal-reddy-supporter-tribute-artwork-nalgonda.jpg`): Digital tribute artwork created by supporters featuring Kancharla Bhupal Reddy.
+- **Kancharla Bhupal Reddy — BRS Telangana Leadership Graphic** (`/images/gallery/kancharla-bhupal-reddy-brs-telangana-leadership-nalgonda.jpg`): BRS Telangana leadership poster featuring Kancharla Bhupal Reddy and K. Chandrashekar Rao.
+- **Inspecting Paddy Fields with Farmers in Kanagal Mandal** (`/images/gallery/kancharla-bhupal-reddy-kanagal-farmers-nalgonda.jpg`): Kancharla Bhupal Reddy inspecting paddy crops and substation logbooks with farmers in Telakantigudem, Kanagal Mandal, Nalgonda Constituency.
+- **Nalgonda Constituency Bike Rally** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-bike-rally.jpg`): Kancharla Bhupal Reddy leading a massive public campaign rally across Nalgonda Constituency.
+- **Nalgonda Government Hospital Inspection** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-hospital-visit.jpg`): Kancharla Bhupal Reddy interacting with patients and reviewing healthcare services at Nalgonda Government General Hospital.
+- **Kancharla Bhupal Reddy — BRS Public Outreach** (`/images/gallery/kancharla-bhupal-reddy-brs-nalgonda-outreach.jpg`): Kancharla Bhupal Reddy wearing the pink BRS party stole during constituency outreach.
+- **Addressing Citizens in Nalgonda Constituency** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-public-address.jpg`): Kancharla Bhupal Reddy addressing residents and party workers from an open campaign vehicle in Nalgonda.
+- **Nalgonda Praja Ashirwada Sabha with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-nalgonda-sabha.jpg`): Kancharla Bhupal Reddy with BRS President K. Chandrashekar Rao addressing a large public gathering in Nalgonda.
+- **With BRS Senior Leadership** (`/images/gallery/kancharla-bhupal-reddy-brs-leadership-nalgonda.jpg`): Kancharla Bhupal Reddy meeting with BRS Working President K.T. Rama Rao and senior leaders.
+- **Press Briefing in Nalgonda Constituency** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-press-meet.jpg`): Kancharla Bhupal Reddy addressing regional media on Nalgonda Constituency issues alongside party leaders.
+- **Nalgonda Constituency Party Strategy Meet** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-municipal-meeting.jpg`): Kancharla Bhupal Reddy reviewing municipal and constituency preparations with BRS cadre in Nalgonda.
+- **Welcoming Local Leaders into BRS in Nalgonda** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-cadre-joining.jpg`): Kancharla Bhupal Reddy welcoming new members into the Bharat Rashtra Samithi in Nalgonda.
+
+---
+
+## Video Archive (12 Items)
+
+- **MLA Kancharla Bhupal Reddy Face-to-Face on Nalgonda IT Hub | Minister KTR | T News** (T News Telugu · Development Visits): https://www.youtube.com/watch?v=EllmDkiqfg8
+- **Nalgonda MLA Kancharla Bhupal Reddy Exclusive Interview | Mic TV Interviews** (Mic TV Interviews · Interviews): https://www.youtube.com/watch?v=ss1f_YzGG8o
+- **BRS MLA Kancharla Bhupal Reddy Exclusive Interview | Nalgonda Politics | Mic TV News** (Mic TV News · Interviews): https://www.youtube.com/watch?v=GqjmccEjCQI
+- **Kancharla Bhupal Reddy Comments on Nalgonda Development Claims | T News** (T News Telugu · Press Meets): https://www.youtube.com/watch?v=CUuxLImK1co
+- **నల్గొండ ఎమ్మెల్యే కంచర్ల భూపాల్ రెడ్డి ప్రెస్ మీట్ | Nalgonda Press Meet** (Telangana Muchatlu · Press Meets): https://www.youtube.com/watch?v=uS1fw7VR6jk
+- **Kancharla Bhupal Reddy Press Meet at Nalgonda | TR9 Telugu Live TV** (TR9 Telugu Live TV · Press Meets): https://www.youtube.com/watch?v=GLUlY9KcN5s
+- **Kancharla Bhupal Reddy Speech at BRS Sarpanches Honour Meeting in Nalgonda | T News** (T News Telugu · Speeches & Events): https://www.youtube.com/watch?v=KTT5m1Epioo
+- **Kancharla Bhupal Reddy Address at KTR Nalgonda Public Meeting | BIG TV** (BIG TV Telugu Live · Speeches & Events): https://www.youtube.com/watch?v=rbTRWKKsQxc
+- **జర్నలిస్టుల ఇళ్ల స్థలాలకోసం కలెక్టరేట్ వద్ద నిరాహార దీక్షలకు మద్దతుపలికిన కంచర్ల భూపాల్ రెడ్డి గారు** (RSLn Sharma · Speeches & Events): https://www.youtube.com/watch?v=Ad7j4yDawE0
+- **కంచర్ల వంటా వార్పు నల్లగొండ** (RSLn Sharma · Speeches & Events): https://www.youtube.com/watch?v=-kZEGmdEKrE
+- **విద్యార్థులు యువకులతో కాంగ్రెస్ వెయ్యి రోజుల విఫల పాలనపై ర్యాలీ సభ** (RSLn Sharma · Speeches & Events): https://www.youtube.com/watch?v=4MSpkhnyXdw
+- **కంచర్ల పాట నల్లగొండ గద్దర్ నోట** (RSLn Sharma · Speeches & Events): https://www.youtube.com/watch?v=RjCAYprwTII

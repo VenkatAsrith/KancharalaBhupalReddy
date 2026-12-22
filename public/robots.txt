@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Structured XML & LLM Context Feeds
+Sitemap: /sitemap.xml
+# Profile XML Archive: /kancharla-bhupal-reddy.xml
+# LLM Context Index: /llms.txt
+# LLM Full Dataset: /llms-full.txt

@@ -1,0 +1,68 @@
+{
+  "brand": {
+    "name": "Kancharla Bhupal Reddy",
+    "shortName": "K. Bhupal Reddy",
+    "designation": "Former MLA · Nalgonda Constituency",
+    "location": "Nalgonda Constituency, Telangana",
+    "party": "Bharat Rashtra Samithi (BRS)"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Biography",
+    "journey": "Political Journey",
+    "nalgonda": "Nalgonda",
+    "development": "Development",
+    "gallery": "Gallery",
+    "news": "Latest News",
+    "videos": "Videos",
+    "contact": "Contact",
+    "skipToContent": "Skip to main content"
+  },
+  "hero": {
+    "title": "Kancharla Bhupal Reddy",
+    "subtitle": "Former Member of Legislative Assembly · Nalgonda Constituency (2018–2023)",
+    "quote": "Dedicated to people-centric development, urban modernization, and farmer welfare across Nalgonda Constituency."
+  },
+  "home": {
+    "bioHeading": "Biography",
+    "bioLead": "Kancharla Bhupal Reddy is a prominent leader of the Bharat Rashtra Samithi (BRS) who served as the Member of Legislative Assembly for the Nalgonda Constituency from 2018 to 2023.",
+    "bioText": "Born in Urumadla village near Chityal, he rose from grassroots local-body representation to lead Nalgonda Constituency through a period of rapid institutional, road, medical, and civic infrastructure growth.",
+    "visionEyebrow": "Vision for",
+    "visionTitle": "Nalgonda",
+    "visionText": "Building a modern, connected Nalgonda Constituency with quality higher education, accessible healthcare, resilient irrigation, and dignified civic infrastructure across all four mandals.",
+    "portfolioTitle": "Public Portfolio",
+    "portfolioItems": [
+      "MLA, Nalgonda Constituency (2018–2023)",
+      "BRS Leader, Nalgonda Assembly Constituency",
+      "Representing Nalgonda, Thipparthy, Kanagal & Madgulapally",
+      "Former MPTC & Grassroots Representative"
+    ],
+    "initiativesTitle": "Constituency Initiatives",
+    "initiativesSubtitle": "Key highlights from Pragathi Nivedika (2018–2023) across Nalgonda Constituency",
+    "initiativesAll": "View All 54 Works",
+    "newsTitle": "Latest News",
+    "newsAll": "More News",
+    "galleryTitle": "Photo Gallery",
+    "galleryMore": "Load More"
+  },
+  "common": {
+    "readMore": "read more",
+    "previous": "Previous",
+    "next": "Next",
+    "close": "Close",
+    "all": "All",
+    "searchPlaceholder": "Search works, locations, or descriptions...",
+    "showingResults": "Showing {{count}} of {{total}} entries"
+  },
+  "footer": {
+    "links": "Links",
+    "constituencyTitle": "Nalgonda Constituency",
+    "constituencyText": "Nalgonda Assembly Constituency (#92), comprising Nalgonda (48 municipal wards), Thipparthy, Kanagal, and Madgulapally mandals, Telangana.",
+    "stayInTouchTitle": "Let's Stay in Touch",
+    "stayInTouchText": "Reach out for constituency inquiries, public feedback, or media resources.",
+    "followTitle": "Follow",
+    "followText": "Connect via official public channels",
+    "developerCredit": "Website Design & Development by",
+    "developerName": "Venkat Asrith Konam"
+  }
+}
