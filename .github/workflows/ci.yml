@@ -1,0 +1,47 @@
+name: CI Build & Cloudflare Dry-Run
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Typecheck, Build & Wrangler Dry-Run
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run lint
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Validate XML & SEO outputs
+        run: |
+          python3 -c "
+          import os, xml.etree.ElementTree as ET
+          ET.parse('dist/sitemap.xml')
+          ET.parse('dist/kancharla-bhupal-reddy.xml')
+          for p in ['dist/index.html', 'dist/robots.txt', 'dist/llms.txt', 'dist/llms-full.txt']:
+              assert os.path.isfile(p) and os.path.getsize(p) > 0, f'Missing or empty: {p}'
+          assert not os.path.exists('dist/_redirects'), 'dist/_redirects causes Cloudflare error 100324 with SPA mode'
+          print('CI asset & XML validation passed.')
+          "
+
+      - name: Wrangler deployment dry-run
+        run: npx wrangler deploy --dry-run

@@ -49,12 +49,22 @@ npm run preview
 
 ---
 
-## Deployment
+## Deployment (Cloudflare Workers + GitHub Actions)
 
-This project builds into a static SPA inside `dist/` with SPA fallback configurations already included:
+This project is configured for **Cloudflare Workers Static Assets** via `wrangler.jsonc` (`assets.directory = "./dist"`, `not_found_handling = "single-page-application"`, observability & traces enabled) with automatic and manually triggered GitHub Actions CI/CD:
 
-- **Vercel**: Configured via `vercel.json` (`rewrites` -> `/index.html`).
-- **Netlify / Cloudflare Pages**: Configured via `public/_redirects` (`/* /index.html 200`).
+- **Direct Deployment Workflow** (`.github/workflows/deploy.yml`):
+  - Triggers automatically on every `push` to `main`, or manually via **Actions -> Deploy to Cloudflare Workers -> Run workflow** (`workflow_dispatch`, with an optional `dry_run` flag).
+  - Runs `npm ci`, `npm run lint`, `npm run build`, validates `dist/sitemap.xml`, `dist/kancharla-bhupal-reddy.xml`, and `llms.txt`, executes `npx wrangler deploy --dry-run`, and deploys directly to Cloudflare Workers via `cloudflare/wrangler-action@v4`.
+- **Pull Request Verification Workflow** (`.github/workflows/ci.yml`):
+  - Runs on every `pull_request` targeting `main` to verify TypeScript, production build, XML feeds, and `wrangler deploy --dry-run` before merging.
+- **Required GitHub Repository Secrets** (`Settings -> Secrets and variables -> Actions`):
+  1. `CLOUDFLARE_API_TOKEN`: API token created with the **Edit Cloudflare Workers** permission policy scoped to your Cloudflare account.
+  2. `CLOUDFLARE_ACCOUNT_ID`: Your Cloudflare Account ID.
+- **Local Dry-Run / Deploy Commands**:
+  - `npm run cf:dry-run` — builds `dist/` and validates the Worker bundle with `wrangler deploy --dry-run`.
+  - `npm run cf:deploy` — builds `dist/` and deploys directly with `wrangler deploy`.
+- **Fallback Host Configuration**: `vercel.json` (`rewrites` -> `/index.html`) is also included. (SPA fallback on Cloudflare Workers is handled natively by `not_found_handling: "single-page-application"` in `wrangler.jsonc`, so `public/_redirects` is omitted to avoid Cloudflare redirect loop code `100324`.)
 - **Environment Variables**: None required for the static build.
 
 ---
