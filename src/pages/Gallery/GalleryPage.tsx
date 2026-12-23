@@ -43,8 +43,8 @@ export function GalleryPage() {
       'Official portraits, public outreach, rallies, and Nalgonda constituency photographs of Kancharla Bhupal Reddy (Kancharala Bhupal Reddy).',
     associatedMedia: GALLERY_ITEMS.map((item) => ({
       '@type': 'ImageObject',
-      contentUrl: item.fallbackImage,
-      thumbnailUrl: item.image,
+      contentUrl: `https://kancharlabhupalreddy.in${item.fallbackImage}`,
+      thumbnailUrl: `https://kancharlabhupalreddy.in${item.image}`,
       name: item.titleEn,
       caption: item.captionEn,
       representativeOfPage: true,

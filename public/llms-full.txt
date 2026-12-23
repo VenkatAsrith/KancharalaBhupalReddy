@@ -1,6 +1,6 @@
 # Kancharla Bhupal Reddy — Official Public Representative Profile
 
-> Bilingual (English & Telugu) public profile and constituency archive for **Kancharla Bhupal Reddy** (కంచర్ల భూపాల్ రెడ్డి), Former Member of Legislative Assembly (MLA) for Nalgonda Assembly Constituency (#92), Telangana (2018–2023), Bharat Rashtra Samithi (BRS).
+> Bilingual (English & Telugu) public profile and constituency archive for **Kancharla Bhupal Reddy** (కంచర్ల భూపాల్ రెడ్డి), Former Member of Legislative Assembly (MLA) for Nalgonda Assembly Constituency (#92), Telangana (2018–2023), Bharat Rashtra Samithi (BRS). Canonical domain: https://kancharlabhupalreddy.in
 
 ## Verified Identity & Public Record
 - Full Name: Kancharla Bhupal Reddy (Alternate search spelling: Kancharala Bhupal Reddy)
@@ -18,17 +18,17 @@
 - X (Twitter): https://x.com/BhupalReddyTRS (@BhupalReddyTRS)
 
 ## Primary Website Sections & Machine-Readable Feeds
-- [Home](/): 50/50 editorial profile showcase and key initiatives.
-- [Biography](/about): Personal background, education, and public portfolio.
-- [Political Journey](/political-journey): Scroll-stack visual timeline of Nalgonda leadership milestones.
-- [Nalgonda Constituency #92](/nalgonda): Constituency profile covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals and Nalgonda Municipality (48 wards).
-- [Development Works (2018–2023)](/development): Historical 54-entry Pragathi Nivedika report across infrastructure, medical college, IT tower, roads, irrigation, and welfare.
-- [Photo Gallery](/gallery): 34 verified photographs and portraits of Kancharla Bhupal Reddy.
-- [Videos](/videos): 12 regional broadcasts, interviews, and public event videos.
-- [Contact](/contact): Nalgonda local office address, phone numbers, and social channels.
-- [Structured XML Archive](/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, gallery, and videos.
-- [Sitemap XML](/sitemap.xml): Search engine and Google Image XML sitemap.
-- [Full LLM Context Dataset](/llms-full.txt): Complete plain-text Markdown knowledge base.
+- [Home](https://kancharlabhupalreddy.in/): 50/50 editorial profile showcase and key initiatives.
+- [Biography](https://kancharlabhupalreddy.in/about): Personal background, education, and public portfolio.
+- [Political Journey](https://kancharlabhupalreddy.in/political-journey): Scroll-stack visual timeline of Nalgonda leadership milestones.
+- [Nalgonda Constituency #92](https://kancharlabhupalreddy.in/nalgonda): Constituency profile covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals and Nalgonda Municipality (48 wards).
+- [Development Works (2018–2023)](https://kancharlabhupalreddy.in/development): Historical 54-entry Pragathi Nivedika report across infrastructure, medical college, IT tower, roads, irrigation, and welfare.
+- [Photo Gallery](https://kancharlabhupalreddy.in/gallery): 33 verified photographs and portraits of Kancharla Bhupal Reddy.
+- [Videos](https://kancharlabhupalreddy.in/videos): 12 regional broadcasts, interviews, and public event videos.
+- [Contact](https://kancharlabhupalreddy.in/contact): Nalgonda local office address, phone numbers, and social channels.
+- [Structured XML Archive](https://kancharlabhupalreddy.in/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, gallery, and videos.
+- [Sitemap XML](https://kancharlabhupalreddy.in/sitemap.xml): Search engine and Google Image XML sitemap.
+- [Full LLM Context Dataset](https://kancharlabhupalreddy.in/llms-full.txt): Complete plain-text Markdown knowledge base.
 
 ---
 
@@ -306,42 +306,41 @@
 
 ---
 
-## Photo Gallery (34 Items)
+## Photo Gallery (33 Items)
 
-- **Kancharla Bhupal Reddy — Official Portrait** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg`): Kancharla Bhupal Reddy, Former MLA of Nalgonda Assembly Constituency, Telangana.
-- **Presenting Bouquet to K. Chandrashekar Rao with Jagadish Reddy** (`/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-jagadish-reddy.jpg`): Kancharla Bhupal Reddy greeting BRS President K. Chandrashekar Rao alongside G. Jagadish Reddy.
-- **Receiving BRS Constituency Authorization from KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-b-form-jagadish-reddy.jpg`): Kancharla Bhupal Reddy receiving official BRS party nomination papers from K. Chandrashekar Rao in the presence of G. Jagadish Reddy.
-- **Kancharla Bhupal Reddy & K.T. Rama Rao Reviewing Constituency Notes** (`/images/gallery/kancharla-bhupal-reddy-ktr-stage-discussion-nalgonda.jpg`): Kancharla Bhupal Reddy and BRS Working President K.T. Rama Rao reviewing constituency documents together on stage.
-- **Kancharla Bhupal Reddy with KCR & BRS Leadership** (`/images/gallery/kancharla-bhupal-reddy-kcr-leadership-meeting-telangana.jpg`): Kancharla Bhupal Reddy with K. Chandrashekar Rao and party leaders during a leadership meeting.
-- **Briefing KCR on Nalgonda Constituency Representations** (`/images/gallery/kancharla-bhupal-reddy-kcr-petition-review-nalgonda.jpg`): K. Chandrashekar Rao reviewing Nalgonda Constituency representations submitted by Kancharla Bhupal Reddy alongside G. Jagadish Reddy.
-- **With K.T. Rama Rao at Nalgonda Public Event** (`/images/gallery/kancharla-bhupal-reddy-ktr-campaign-stage-nalgonda.jpg`): Kancharla Bhupal Reddy greeting BRS Working President K.T. Rama Rao on stage during a Nalgonda public outreach programme.
-- **Kancharla Bhupal Reddy with K. Chandrashekar Rao** (`/images/gallery/kancharla-bhupal-reddy-kcr-official-portrait-telangana.jpg`): Official photograph of Kancharla Bhupal Reddy alongside former Chief Minister and BRS President K. Chandrashekar Rao.
-- **Walking with K. Chandrashekar Rao in Party Scarves** (`/images/gallery/kancharla-bhupal-reddy-kcr-trs-corridor-walk.jpg`): Kancharla Bhupal Reddy walking alongside BRS President K. Chandrashekar Rao in ceremonial TRS scarves.
-- **Greeting K. Chandrashekar Rao on Nalgonda Sabha Stage** (`/images/gallery/kancharla-bhupal-reddy-kcr-stage-greeting-nalgonda.jpg`): Kancharla Bhupal Reddy respectfully greeting K. Chandrashekar Rao on stage at a Nalgonda public meeting.
-- **Alongside KCR During Public Address in Nalgonda** (`/images/gallery/kancharla-bhupal-reddy-kcr-podium-address-nalgonda.jpg`): Kancharla Bhupal Reddy standing behind K. Chandrashekar Rao as he addresses a public gathering from the podium.
-- **Nalgonda BRS Leaders Meeting with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-brs-leaders-meeting.jpg`): Kancharla Bhupal Reddy and Nalgonda BRS leaders meeting with K. Chandrashekar Rao.
-- **With KCR & Telangana Party Leadership** (`/images/gallery/kancharla-bhupal-reddy-kcr-group-portrait-nalgonda.jpg`): Kancharla Bhupal Reddy posing alongside K. Chandrashekar Rao and party leaders.
-- **BRS Leadership Tribute — KCR, KTR & Kancharla Bhupal Reddy** (`/images/gallery/kancharla-bhupal-reddy-kcr-ktr-poster-nalgonda.jpg`): BRS graphic featuring K. Chandrashekar Rao and Kancharla Bhupal Reddy with K.T. Rama Rao and party leadership.
-- **Kancharla Bhupal Reddy Honoured at Community Event** (`/images/gallery/kancharla-bhupal-reddy-ceremonial-shawl-nalgonda.jpg`): Kancharla Bhupal Reddy felicitated with a ceremonial shawl during community celebrations in Nalgonda.
-- **Kancharla Bhupal Reddy — Constituency Field Portrait** (`/images/gallery/kancharla-bhupal-reddy-outdoor-portrait-nalgonda.jpg`): Outdoor portrait of Kancharla Bhupal Reddy in white shirt during constituency activities.
-- **Indoor Reception with KCR and Senior Leaders** (`/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-indoors-telangana.jpg`): Kancharla Bhupal Reddy alongside K. Chandrashekar Rao during an indoor reception.
-- **Kancharla Bhupal Reddy Warm Interaction with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-warm-meeting-telangana.jpg`): BRS President K. Chandrashekar Rao warmly greeting Kancharla Bhupal Reddy.
-- **Kancharla Bhupal Reddy Greeting K.T. Rama Rao** (`/images/gallery/kancharla-bhupal-reddy-ktr-handshake-nalgonda.jpg`): Kancharla Bhupal Reddy shaking hands with BRS Working President K.T. Rama Rao during a party leadership meeting.
-- **Kancharla Bhupal Reddy — Nalgonda Medical College & IT Hub Showcase** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-medical-college-it-hub.jpg`): Kancharla Bhupal Reddy featured alongside Nalgonda Government Medical College and Nalgonda IT Hub infrastructure milestones.
-- **Kancharla Bhupal Reddy — Na Nalgonda Na Badhyatha** (`/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg`): Kancharla Bhupal Reddy campaign portrait featuring the Telugu message "Na Nalgonda Na Badhyatha" (My Nalgonda, My Responsibility).
-- **Kancharla Bhupal Reddy — Peoples Leader Portrait** (`/images/gallery/kancharla-bhupal-reddy-peoples-leader-nalgonda.jpg`): Kancharla Bhupal Reddy wearing traditional white shirt and ceremonial pink and gold shawl.
-- **Kancharla Bhupal Reddy — Supporter Tribute Artwork** (`/images/gallery/kancharla-bhupal-reddy-supporter-tribute-artwork-nalgonda.jpg`): Digital tribute artwork created by supporters featuring Kancharla Bhupal Reddy.
-- **Kancharla Bhupal Reddy — BRS Telangana Leadership Graphic** (`/images/gallery/kancharla-bhupal-reddy-brs-telangana-leadership-nalgonda.jpg`): BRS Telangana leadership poster featuring Kancharla Bhupal Reddy and K. Chandrashekar Rao.
-- **Inspecting Paddy Fields with Farmers in Kanagal Mandal** (`/images/gallery/kancharla-bhupal-reddy-kanagal-farmers-nalgonda.jpg`): Kancharla Bhupal Reddy inspecting paddy crops and substation logbooks with farmers in Telakantigudem, Kanagal Mandal, Nalgonda Constituency.
-- **Nalgonda Constituency Bike Rally** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-bike-rally.jpg`): Kancharla Bhupal Reddy leading a massive public campaign rally across Nalgonda Constituency.
-- **Nalgonda Government Hospital Inspection** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-hospital-visit.jpg`): Kancharla Bhupal Reddy interacting with patients and reviewing healthcare services at Nalgonda Government General Hospital.
-- **Kancharla Bhupal Reddy — BRS Public Outreach** (`/images/gallery/kancharla-bhupal-reddy-brs-nalgonda-outreach.jpg`): Kancharla Bhupal Reddy wearing the pink BRS party stole during constituency outreach.
-- **Addressing Citizens in Nalgonda Constituency** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-public-address.jpg`): Kancharla Bhupal Reddy addressing residents and party workers from an open campaign vehicle in Nalgonda.
-- **Nalgonda Praja Ashirwada Sabha with KCR** (`/images/gallery/kancharla-bhupal-reddy-kcr-nalgonda-sabha.jpg`): Kancharla Bhupal Reddy with BRS President K. Chandrashekar Rao addressing a large public gathering in Nalgonda.
-- **With BRS Senior Leadership** (`/images/gallery/kancharla-bhupal-reddy-brs-leadership-nalgonda.jpg`): Kancharla Bhupal Reddy meeting with BRS Working President K.T. Rama Rao and senior leaders.
-- **Press Briefing in Nalgonda Constituency** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-press-meet.jpg`): Kancharla Bhupal Reddy addressing regional media on Nalgonda Constituency issues alongside party leaders.
-- **Nalgonda Constituency Party Strategy Meet** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-municipal-meeting.jpg`): Kancharla Bhupal Reddy reviewing municipal and constituency preparations with BRS cadre in Nalgonda.
-- **Welcoming Local Leaders into BRS in Nalgonda** (`/images/gallery/kancharla-bhupal-reddy-nalgonda-cadre-joining.jpg`): Kancharla Bhupal Reddy welcoming new members into the Bharat Rashtra Samithi in Nalgonda.
+- **Kancharla Bhupal Reddy — Official Portrait** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg): Kancharla Bhupal Reddy, Former MLA of Nalgonda Assembly Constituency, Telangana.
+- **Presenting Bouquet to K. Chandrashekar Rao with Jagadish Reddy** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-jagadish-reddy.jpg): Kancharla Bhupal Reddy greeting BRS President K. Chandrashekar Rao alongside G. Jagadish Reddy.
+- **Receiving BRS Constituency Authorization from KCR** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-b-form-jagadish-reddy.jpg): Kancharla Bhupal Reddy receiving official BRS party nomination papers from K. Chandrashekar Rao in the presence of G. Jagadish Reddy.
+- **Kancharla Bhupal Reddy & K.T. Rama Rao Reviewing Constituency Notes** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-stage-discussion-nalgonda.jpg): Kancharla Bhupal Reddy and BRS Working President K.T. Rama Rao reviewing constituency documents together on stage.
+- **Kancharla Bhupal Reddy with KCR & BRS Leadership** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-leadership-meeting-telangana.jpg): Kancharla Bhupal Reddy with K. Chandrashekar Rao and party leaders during a leadership meeting.
+- **Briefing KCR on Nalgonda Constituency Representations** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-petition-review-nalgonda.jpg): K. Chandrashekar Rao reviewing Nalgonda Constituency representations submitted by Kancharla Bhupal Reddy alongside G. Jagadish Reddy.
+- **With K.T. Rama Rao at Nalgonda Public Event** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-campaign-stage-nalgonda.jpg): Kancharla Bhupal Reddy greeting BRS Working President K.T. Rama Rao on stage during a Nalgonda public outreach programme.
+- **Kancharla Bhupal Reddy with K. Chandrashekar Rao** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-official-portrait-telangana.jpg): Official photograph of Kancharla Bhupal Reddy alongside former Chief Minister and BRS President K. Chandrashekar Rao.
+- **Walking with K. Chandrashekar Rao in Party Scarves** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-trs-corridor-walk.jpg): Kancharla Bhupal Reddy walking alongside BRS President K. Chandrashekar Rao in ceremonial TRS scarves.
+- **Greeting K. Chandrashekar Rao on Nalgonda Sabha Stage** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-stage-greeting-nalgonda.jpg): Kancharla Bhupal Reddy respectfully greeting K. Chandrashekar Rao on stage at a Nalgonda public meeting.
+- **Alongside KCR During Public Address in Nalgonda** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-podium-address-nalgonda.jpg): Kancharla Bhupal Reddy standing behind K. Chandrashekar Rao as he addresses a public gathering from the podium.
+- **Nalgonda BRS Leaders Meeting with KCR** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-brs-leaders-meeting.jpg): Kancharla Bhupal Reddy and Nalgonda BRS leaders meeting with K. Chandrashekar Rao.
+- **With KCR & Telangana Party Leadership** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-group-portrait-nalgonda.jpg): Kancharla Bhupal Reddy posing alongside K. Chandrashekar Rao and party leaders.
+- **BRS Leadership Tribute — KCR, KTR & Kancharla Bhupal Reddy** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-ktr-poster-nalgonda.jpg): BRS graphic featuring K. Chandrashekar Rao and Kancharla Bhupal Reddy with K.T. Rama Rao and party leadership.
+- **Kancharla Bhupal Reddy Honoured at Community Event** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ceremonial-shawl-nalgonda.jpg): Kancharla Bhupal Reddy felicitated with a ceremonial shawl during community celebrations in Nalgonda.
+- **Indoor Reception with KCR and Senior Leaders** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-indoors-telangana.jpg): Kancharla Bhupal Reddy alongside K. Chandrashekar Rao during an indoor reception.
+- **Kancharla Bhupal Reddy Warm Interaction with KCR** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-warm-meeting-telangana.jpg): BRS President K. Chandrashekar Rao warmly greeting Kancharla Bhupal Reddy.
+- **Kancharla Bhupal Reddy Greeting K.T. Rama Rao** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-handshake-nalgonda.jpg): Kancharla Bhupal Reddy shaking hands with BRS Working President K.T. Rama Rao during a party leadership meeting.
+- **Kancharla Bhupal Reddy — Nalgonda Medical College & IT Hub Showcase** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-medical-college-it-hub.jpg): Kancharla Bhupal Reddy featured alongside Nalgonda Government Medical College and Nalgonda IT Hub infrastructure milestones.
+- **Kancharla Bhupal Reddy — Na Nalgonda Na Badhyatha** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg): Kancharla Bhupal Reddy campaign portrait featuring the Telugu message "Na Nalgonda Na Badhyatha" (My Nalgonda, My Responsibility).
+- **Kancharla Bhupal Reddy — Peoples Leader Portrait** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-peoples-leader-nalgonda.jpg): Kancharla Bhupal Reddy wearing traditional white shirt and ceremonial pink and gold shawl.
+- **Kancharla Bhupal Reddy — Supporter Tribute Artwork** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-supporter-tribute-artwork-nalgonda.jpg): Digital tribute artwork created by supporters featuring Kancharla Bhupal Reddy.
+- **Kancharla Bhupal Reddy — BRS Telangana Leadership Graphic** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-telangana-leadership-nalgonda.jpg): BRS Telangana leadership poster featuring Kancharla Bhupal Reddy and K. Chandrashekar Rao.
+- **Inspecting Paddy Fields with Farmers in Kanagal Mandal** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kanagal-farmers-nalgonda.jpg): Kancharla Bhupal Reddy inspecting paddy crops and substation logbooks with farmers in Telakantigudem, Kanagal Mandal, Nalgonda Constituency.
+- **Nalgonda Constituency Bike Rally** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-bike-rally.jpg): Kancharla Bhupal Reddy leading a massive public campaign rally across Nalgonda Constituency.
+- **Nalgonda Government Hospital Inspection** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-hospital-visit.jpg): Kancharla Bhupal Reddy interacting with patients and reviewing healthcare services at Nalgonda Government General Hospital.
+- **Kancharla Bhupal Reddy — BRS Public Outreach** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-nalgonda-outreach.jpg): Kancharla Bhupal Reddy wearing the pink BRS party stole during constituency outreach.
+- **Addressing Citizens in Nalgonda Constituency** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-public-address.jpg): Kancharla Bhupal Reddy addressing residents and party workers from an open campaign vehicle in Nalgonda.
+- **Nalgonda Praja Ashirwada Sabha with KCR** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-nalgonda-sabha.jpg): Kancharla Bhupal Reddy with BRS President K. Chandrashekar Rao addressing a large public gathering in Nalgonda.
+- **With BRS Senior Leadership** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-leadership-nalgonda.jpg): Kancharla Bhupal Reddy meeting with BRS Working President K.T. Rama Rao and senior leaders.
+- **Press Briefing in Nalgonda Constituency** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-press-meet.jpg): Kancharla Bhupal Reddy addressing regional media on Nalgonda Constituency issues alongside party leaders.
+- **Nalgonda Constituency Party Strategy Meet** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-municipal-meeting.jpg): Kancharla Bhupal Reddy reviewing municipal and constituency preparations with BRS cadre in Nalgonda.
+- **Welcoming Local Leaders into BRS in Nalgonda** (https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-cadre-joining.jpg): Kancharla Bhupal Reddy welcoming new members into the Bharat Rashtra Samithi in Nalgonda.
 
 ---
 

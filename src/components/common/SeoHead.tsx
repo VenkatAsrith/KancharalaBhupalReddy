@@ -1,6 +1,8 @@
 import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 
+export const SITE_URL = 'https://kancharlabhupalreddy.in';
+
 interface SeoHeadProps {
   titleEn: string;
   titleTe: string;
@@ -21,7 +23,7 @@ export function SeoHead({
   keywordsEn = 'Kancharla Bhupal Reddy, Nalgonda MLA, Nalgonda Constituency, BRS Telangana, Kancharla Bhupal Reddy Nalgonda',
   keywordsTe = 'కంచర్ల భూపాల్ రెడ్డి, నల్లగొండ ఎమ్మెల్యే, నల్లగొండ నియోజకవర్గం, బిఆర్ఎస్ తెలంగాణ',
   path = '/',
-  image = '/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait-960.webp',
+  image = '/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg',
   structuredData,
 }: SeoHeadProps) {
   const { i18n } = useTranslation();
@@ -29,6 +31,9 @@ export function SeoHead({
   const title = isTe ? titleTe : titleEn;
   const description = isTe ? descriptionTe : descriptionEn;
   const keywords = isTe ? keywordsTe : keywordsEn;
+  const canonicalUrl = `${SITE_URL}${path === '/' ? '/' : path}`;
+  const absoluteImage = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+  const isNotFound = path === '/404';
 
   const schemas = Array.isArray(structuredData)
     ? structuredData
@@ -47,20 +52,24 @@ export function SeoHead({
       <meta name="geo.placename" content="Nalgonda, Telangana" />
       <meta
         name="robots"
-        content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+        content={
+          isNotFound
+            ? 'noindex, follow'
+            : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+        }
       />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Kancharla Bhupal Reddy" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      <meta property="og:url" content={path} />
-      <meta property="og:image" content={image} />
+      <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:image" content={absoluteImage} />
       <meta property="og:locale" content={isTe ? 'te_IN' : 'en_IN'} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={image} />
-      <link rel="canonical" href={path} />
+      <meta name="twitter:image" content={absoluteImage} />
+      {!isNotFound && <link rel="canonical" href={canonicalUrl} />}
       {schemas.map((schema, idx) => (
         <script key={idx} type="application/ld+json">
           {JSON.stringify(schema)}

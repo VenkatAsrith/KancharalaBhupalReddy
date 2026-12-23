@@ -118,8 +118,9 @@ export function HomePage() {
           '@type': 'Person',
           name: 'Kancharla Bhupal Reddy',
           alternateName: 'కంచర్ల భూపాల్ రెడ్డి',
+          url: 'https://kancharlabhupalreddy.in/',
           jobTitle: 'Former Member of Legislative Assembly, Nalgonda Constituency (2018–2023)',
-          image: '/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg',
+          image: 'https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg',
           telephone: CONTACT_INFO.phones.map((p) => p.schema),
           address: {
             '@type': 'PostalAddress',

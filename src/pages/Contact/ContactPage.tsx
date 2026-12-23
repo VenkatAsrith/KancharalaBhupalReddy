@@ -21,7 +21,7 @@ export function ContactPage() {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: 'Contact Kancharla Bhupal Reddy — Nalgonda Constituency Office',
-    url: '/contact',
+    url: 'https://kancharlabhupalreddy.in/contact',
     mainEntity: {
       '@type': 'Person',
       name: 'Kancharla Bhupal Reddy',

@@ -244,21 +244,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     objectPosition: 'top',
   },
   {
-    id: 'kancharla-bhupal-reddy-outdoor-portrait',
-    titleEn: 'Kancharla Bhupal Reddy — Constituency Field Portrait',
-    titleTe: 'కంచర్ల భూపాల్ రెడ్డి — పర్యటన చిత్రం',
-    captionEn:
-      'Outdoor portrait of Kancharla Bhupal Reddy in white shirt during constituency activities.',
-    captionTe:
-      'నల్లగొండ నియోజకవర్గ పర్యటనలో కంచర్ల భూపాల్ రెడ్డి.',
-    category: 'Official Portraits',
-    image: '/images/gallery/kancharla-bhupal-reddy-outdoor-portrait-nalgonda-480.webp',
-    fallbackImage: '/images/gallery/kancharla-bhupal-reddy-outdoor-portrait-nalgonda.jpg',
-    srcSet:
-      '/images/gallery/kancharla-bhupal-reddy-outdoor-portrait-nalgonda-480.webp 447w',
-    objectPosition: 'top',
-  },
-  {
     id: 'kancharla-bhupal-reddy-kcr-bouquet-indoors',
     titleEn: 'Indoor Reception with KCR and Senior Leaders',
     titleTe: 'కేసీఆర్ గారి సమక్షంలో పుష్పగుచ్ఛం అందజేస్తున్న దృశ్యం',

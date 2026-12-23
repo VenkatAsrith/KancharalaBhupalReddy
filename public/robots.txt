@@ -26,7 +26,7 @@ User-agent: Google-Extended
 Allow: /
 
 # Structured XML & LLM Context Feeds
-Sitemap: /sitemap.xml
-# Profile XML Archive: /kancharla-bhupal-reddy.xml
-# LLM Context Index: /llms.txt
-# LLM Full Dataset: /llms-full.txt
+Sitemap: https://kancharlabhupalreddy.in/sitemap.xml
+# Profile XML Archive: https://kancharlabhupalreddy.in/kancharla-bhupal-reddy.xml
+# LLM Context Index: https://kancharlabhupalreddy.in/llms.txt
+# LLM Full Dataset: https://kancharlabhupalreddy.in/llms-full.txt
