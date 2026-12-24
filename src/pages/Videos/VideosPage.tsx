@@ -31,8 +31,10 @@ export function VideosPage() {
       <SeoHead
         titleEn="Video Archive — Speeches, Interviews & Press Meets | Kancharla Bhupal Reddy"
         titleTe="వీడియో మాలిక — ప్రసంగాలు, ఇంటర్వ్యూలు & ప్రెస్ మీట్లు | కంచర్ల భూపాల్ రెడ్డి"
-        descriptionEn="Publicly available interviews, press meets, speeches, and Nalgonda event broadcasts featuring Kancharla Bhupal Reddy."
+        descriptionEn="Watch interviews, Nalgonda IT Hub coverage, press meets, public event speeches, and constituency videos featuring Kancharla Bhupal Reddy."
         descriptionTe="కంచర్ల భూపాల్ రెడ్డి ఇంటర్వ్యూలు, ప్రెస్ మీట్లు, ప్రసంగాలు మరియు నల్లగొండ కార్యక్రమాల వీడియో సమాహారం."
+        keywordsEn="Kancharla Bhupal Reddy videos, Kancharala Bhupal Reddy speeches interviews, Nalgonda BRS press meet videos, Kancharla Bhupal Reddy YouTube"
+        keywordsTe="కంచర్ల భూపాల్ రెడ్డి వీడియోలు, కంచర్ల భూపాల్ రెడ్డి ప్రసంగాలు, నల్లగొండ బిఆర్ఎస్ వీడియోలు"
         path="/videos"
       />
 

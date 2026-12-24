@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<publicProfile url="https://kancharlabhupalreddy.in/" updated="2026-12-22" lang="en,te">
+<publicProfile url="https://kancharlabhupalreddy.in/" updated="2026-12-24" lang="en,te">
   <representative>
     <fullName lang="en">Kancharla Bhupal Reddy</fullName>
     <fullName lang="te">కంచర్ల భూపాల్ రెడ్డి</fullName>
@@ -414,6 +414,16 @@
       <description lang="te">నల్లగొండ నియోజకవర్గంలోని 67 పాఠశాలలకు గాను "మన ఊరు - మన బడి" పథకం ద్వారా పాఠశాలల మౌళిక వసతుల కల్పన మరియు సుందరీకరణ.</description>
     </initiative>
   </developmentReport>
+  <governmentOrders count="2">
+    <order number="G.O.Rt.No.244" date="10-08-2022" department="Planning (VI) Department">
+      <title>Special Development Fund — Nalgonda Municipality Works (Rs. 233.82 Crore)</title>
+      <pdf>https://kancharlabhupalreddy.in/documents/go-rt-no-244-nalgonda-special-development-fund-2022.pdf</pdf>
+    </order>
+    <order number="G.O.Rt.No.762" date="29-09-2023" department="MA&amp;UD (UBS) Department">
+      <title>AMRUT 2.0 Water Supply &amp; Sewerage Projects — Package II Nalgonda &amp; Khammam PH Divisions (Rs. 1758.36 Crore)</title>
+      <pdf>https://kancharlabhupalreddy.in/documents/go-rt-no-762-amrut-2-0-nalgonda-2023.pdf</pdf>
+    </order>
+  </governmentOrders>
   <gallery count="33">
     <photo id="kancharla-bhupal-reddy-portrait">
       <title>Kancharla Bhupal Reddy — Official Portrait</title>

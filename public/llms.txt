@@ -23,9 +23,13 @@
 - [Political Journey](https://kancharlabhupalreddy.in/political-journey): Scroll-stack visual timeline of Nalgonda leadership milestones.
 - [Nalgonda Constituency #92](https://kancharlabhupalreddy.in/nalgonda): Constituency profile covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals and Nalgonda Municipality (48 wards).
 - [Development Works (2018–2023)](https://kancharlabhupalreddy.in/development): Historical 54-entry Pragathi Nivedika report across infrastructure, medical college, IT tower, roads, irrigation, and welfare.
+- [Government Orders (G.O.s)](https://kancharlabhupalreddy.in/government-orders): Official Telangana Government Orders G.O.Rt.No.244 (10-08-2022) & G.O.Rt.No.762 (29-09-2023) with document previews and PDFs.
 - [Photo Gallery](https://kancharlabhupalreddy.in/gallery): 33 verified photographs and portraits of Kancharla Bhupal Reddy.
 - [Videos](https://kancharlabhupalreddy.in/videos): 12 regional broadcasts, interviews, and public event videos.
 - [Contact](https://kancharlabhupalreddy.in/contact): Nalgonda local office address, phone numbers, and social channels.
-- [Structured XML Archive](https://kancharlabhupalreddy.in/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, gallery, and videos.
+- [Structured XML Archive](https://kancharlabhupalreddy.in/kancharla-bhupal-reddy.xml): Machine-readable XML profile, constituency facts, brochure entries, Government Orders, gallery, and videos.
+- [Structured JSON Dataset](https://kancharlabhupalreddy.in/profile.json): Machine-readable JSON dataset for AI agents and web scrapers.
 - [Sitemap XML](https://kancharlabhupalreddy.in/sitemap.xml): Search engine and Google Image XML sitemap.
 - [Full LLM Context Dataset](https://kancharlabhupalreddy.in/llms-full.txt): Complete plain-text Markdown knowledge base.
+- [G.O.Rt.No.244 PDF (10-08-2022)](https://kancharlabhupalreddy.in/documents/go-rt-no-244-nalgonda-special-development-fund-2022.pdf): Special Development Fund ₹233.82 Crore administrative sanction for Nalgonda Municipality.
+- [G.O.Rt.No.762 PDF (29-09-2023)](https://kancharlabhupalreddy.in/documents/go-rt-no-762-amrut-2-0-nalgonda-2023.pdf): AMRUT 2.0 administrative sanction including Package II for Nalgonda & Khammam PH Divisions.

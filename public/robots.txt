@@ -4,6 +4,9 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -19,14 +22,24 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-# Structured XML & LLM Context Feeds
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Search Sitemaps & AI / LLM Scraper Datasets
 Sitemap: https://kancharlabhupalreddy.in/sitemap.xml
 # Profile XML Archive: https://kancharlabhupalreddy.in/kancharla-bhupal-reddy.xml
+# Structured JSON Dataset: https://kancharlabhupalreddy.in/profile.json
 # LLM Context Index: https://kancharlabhupalreddy.in/llms.txt
 # LLM Full Dataset: https://kancharlabhupalreddy.in/llms-full.txt

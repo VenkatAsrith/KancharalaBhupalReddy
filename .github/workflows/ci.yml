@@ -31,17 +31,18 @@ jobs:
       - name: Build production bundle
         run: npm run build
 
-      - name: Validate XML & SEO outputs
+      - name: Validate XML, JSON & SEO HTML outputs
         run: |
           python3 -c "
-          import os, xml.etree.ElementTree as ET
+          import json, os, xml.etree.ElementTree as ET
           ET.parse('dist/sitemap.xml')
           ET.parse('dist/kancharla-bhupal-reddy.xml')
-          for p in ['dist/index.html', 'dist/robots.txt', 'dist/llms.txt', 'dist/llms-full.txt']:
+          json.load(open('dist/profile.json', encoding='utf-8'))
+          for p in ['dist/index.html', 'dist/about.html', 'dist/development.html', 'dist/government-orders.html', 'dist/robots.txt', 'dist/llms.txt', 'dist/llms-full.txt']:
               assert os.path.isfile(p) and os.path.getsize(p) > 0, f'Missing or empty: {p}'
           assert not os.path.exists('dist/_redirects'), 'dist/_redirects causes Cloudflare error 100324 with SPA mode'
-          print('CI asset & XML validation passed.')
+          print('CI asset, SEO HTML, JSON & XML validation passed.')
           "
 
       - name: Wrangler deployment dry-run
-        run: npx wrangler deploy --dry-run
+        run: npx wrangler deploy --config wrangler.jsonc --dry-run

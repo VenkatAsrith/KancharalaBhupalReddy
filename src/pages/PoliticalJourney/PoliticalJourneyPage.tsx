@@ -106,10 +106,12 @@ export function PoliticalJourneyPage() {
   return (
     <>
       <SeoHead
-        titleEn="Political Journey — Kancharla Bhupal Reddy | Nalgonda Constituency"
+        titleEn="Political Journey — Kancharla Bhupal Reddy | Nalgonda MLA Timeline"
         titleTe="రాజకీయ ప్రస్థానం — కంచర్ల భూపాల్ రెడ్డి | నల్లగొండ నియోజకవర్గం"
-        descriptionEn="Scroll-stack visual timeline of Kancharla Bhupal Reddy's public service in Nalgonda Constituency."
-        descriptionTe="నల్లగొండ నియోజకవర్గంలో కంచర్ల భూపాల్ రెడ్డి రాజకీయ ప్రస్థానం మరియు ప్రజా సేవా చిత్ర కాలక్రమం."
+        descriptionEn="Chronological political journey of Kancharla Bhupal Reddy from grassroots MPTC service to Former MLA of Nalgonda Assembly Constituency (2018–2023) and BRS leadership."
+        descriptionTe="క్షేత్రస్థాయి ఎంపీటీసీ సేవ నుండి నల్లగొండ శాసనసభ్యునిగా (2018–2023) మరియు బిఆర్ఎస్ నాయకత్వంలో కంచర్ల భూపాల్ రెడ్డి రాజకీయ ప్రస్థానం."
+        keywordsEn="Kancharla Bhupal Reddy political journey, Kancharala Bhupal Reddy MLA timeline, Kancharla Bhupal Reddy BRS Nalgonda, Nalgonda MLA 2018 2023"
+        keywordsTe="కంచర్ల భూపాల్ రెడ్డి రాజకీయ ప్రస్థానం, నల్లగొండ బిఆర్ఎస్ నాయకులు, నల్లగొండ ఎమ్మెల్యే 2018 2023"
         path="/political-journey"
       />
 

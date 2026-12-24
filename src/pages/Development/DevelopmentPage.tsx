@@ -1,6 +1,14 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ChevronDown, ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
+import {
+  ArrowRight,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  FileCheck2,
+  MapPin,
+} from 'lucide-react';
 import { SeoHead } from '../../components/common/SeoHead';
 import { SectionHeader } from '../../components/common/SectionHeader';
 import {
@@ -58,30 +66,41 @@ export function DevelopmentPage() {
       <SeoHead
         titleEn="Nalgonda Development Works (2018–2023) — Kancharla Bhupal Reddy | Pragathi Nivedika"
         titleTe="నల్లగొండ అభివృద్ధి పనులు (2018–2023) — కంచర్ల భూపాల్ రెడ్డి | ప్రగతి నివేదిక"
-        descriptionEn="Development report of Kancharla Bhupal Reddy in Nalgonda Assembly Constituency (2018–2023): Medical College, IT Tower, roads, drainage, irrigation, and welfare."
-        descriptionTe="2018 నుండి 2023 వరకు నల్లగొండ నియోజకవర్గంలో కంచర్ల భూపాల్ రెడ్డి చేపట్టిన అభివృద్ధి మరియు సంక్షేమ కార్యక్రమాల సమగ్ర ప్రగతి నివేదిక."
-        keywordsEn="Kancharla Bhupal Reddy development works, Nalgonda IT Tower, Nalgonda Medical College, Nalgonda Pragathi Nivedika, Kancharla Bhupal Reddy MLA works"
+        descriptionEn="Development report of Kancharla Bhupal Reddy in Nalgonda Assembly Constituency (2018–2023): Medical College, IT Tower, roads, drainage, irrigation, welfare, and official Telangana Government Orders (G.O.s)."
+        descriptionTe="2018 నుండి 2023 వరకు నల్లగొండ నియోజకవర్గంలో కంచర్ల భూపాల్ రెడ్డి చేపట్టిన అభివృద్ధి, సంక్షేమ కార్యక్రమాలు మరియు ప్రభుత్వ ఉత్తర్వులు."
+        keywordsEn="Kancharla Bhupal Reddy development works, Kancharala Bhupal Reddy Nalgonda works, Nalgonda IT Tower, Nalgonda Medical College, Nalgonda Pragathi Nivedika, Kancharla Bhupal Reddy GOs"
         keywordsTe="కంచర్ల భూపాల్ రెడ్డి అభివృద్ధి పనులు, నల్లగొండ ప్రగతి నివేదిక, నల్లగొండ ఐటీ టవర్, నల్లగొండ మెడికల్ కాలేజ్"
         path="/development"
         structuredData={itemListSchema}
       />
 
-      {/* Header Banner */}
+      {/* Header Banner + View G.O.s Navigation CTA */}
       <section className="border-b border-border bg-background py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            eyebrow={isTe ? 'ప్రగతి నివేదిక (2018–2023)' : 'Pragathi Nivedika (2018–2023)'}
-            title={
-              isTe
-                ? 'నల్లగొండ నియోజకవర్గ అభివృద్ధి & సంక్షేమ కార్యక్రమాలు'
-                : 'Nalgonda Constituency Development & Welfare Works'
-            }
-            subtitle={
-              isTe
-                ? '2018 నుండి 2023 వరకు నల్లగొండ నియోజకవర్గంలో చేపట్టిన అభివృద్ధి, మౌలిక వసతులు మరియు సంక్షేమ కార్యక్రమాల వివరాలు.'
-                : 'Infrastructure, healthcare, education, irrigation, and welfare initiatives across Nalgonda Assembly Constituency.'
-            }
-          />
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <SectionHeader
+              eyebrow={isTe ? 'ప్రగతి నివేదిక (2018–2023)' : 'Pragathi Nivedika (2018–2023)'}
+              title={
+                isTe
+                  ? 'నల్లగొండ నియోజకవర్గ అభివృద్ధి & సంక్షేమ కార్యక్రమాలు'
+                  : 'Nalgonda Constituency Development & Welfare Works'
+              }
+              subtitle={
+                isTe
+                  ? '2018 నుండి 2023 వరకు నల్లగొండ నియోజకవర్గంలో చేపట్టిన అభివృద్ధి, మౌలిక వసతులు మరియు సంక్షేమ కార్యక్రమాల వివరాలు.'
+                  : 'Infrastructure, healthcare, education, irrigation, and welfare initiatives across Nalgonda Assembly Constituency.'
+              }
+            />
+
+            <Link
+              to="/government-orders"
+              className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2.5 self-start rounded bg-primary px-5 py-3 text-xs font-bold uppercase tracking-wider text-white shadow-card transition-colors hover:bg-primary-dark lg:self-end"
+            >
+              <FileCheck2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>{isTe ? 'ప్రభుత్వ ఉత్తర్వులు (View G.O.s)' : 'View G.O.s'}</span>
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
 

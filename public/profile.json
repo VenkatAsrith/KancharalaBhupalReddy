@@ -1,0 +1,749 @@
+{
+  "schemaVersion": "1.0",
+  "updated": "2026-12-24",
+  "canonicalUrl": "https://kancharlabhupalreddy.in/",
+  "representative": {
+    "fullName": "Kancharla Bhupal Reddy",
+    "teluguName": "కంచర్ల భూపాల్ రెడ్డి",
+    "alternateSpellings": [
+      "Kancharala Bhupal Reddy",
+      "Bhupal Reddy Kancharla"
+    ],
+    "office": "Former Member of Legislative Assembly (MLA), Nalgonda Assembly Constituency (#92)",
+    "tenure": "2018-2023",
+    "party": "Bharat Rashtra Samithi (BRS)",
+    "nativePlace": "Urumadla Village, Chityal Mandal, Nalgonda, Telangana",
+    "parents": "Late Malla Reddy & Kausalya",
+    "family": "Spouse: Ramadevi; Daughter: Srilaxmi",
+    "education": [
+      "Zilla Parishad High School (ZPHS), Urumadla",
+      "Ravi College, Chityala (1990-1993)",
+      "Nizam College, Hyderabad — B.Com (1993-1996)"
+    ]
+  },
+  "contact": {
+    "officeAddress": "H.No. 6-2-1242/1, New V.T. Colony, Hyderabad Road, Nalgonda Town, Telangana — 508001",
+    "phones": [
+      "+91-7665117799",
+      "+91-9959304307"
+    ],
+    "social": {
+      "instagram": "https://www.instagram.com/bhupalreddytrs/",
+      "facebook": "https://www.facebook.com/KancharlaBhupalReddyOfficial/",
+      "x": "https://x.com/BhupalReddyTRS",
+      "videos": "https://kancharlabhupalreddy.in/videos"
+    }
+  },
+  "constituency": {
+    "name": "Nalgonda Assembly Constituency (#92)",
+    "state": "Telangana",
+    "mandals": [
+      "Nalgonda",
+      "Thipparthy",
+      "Kanagal",
+      "Madgulapally"
+    ],
+    "urbanLocalBody": "Nalgonda Municipality (48 Wards)",
+    "parliamentarySegment": "Nalgonda Lok Sabha Constituency"
+  },
+  "governmentOrders": [
+    {
+      "goNumber": "G.O.Rt.No.244",
+      "date": "10-08-2022",
+      "department": "Planning (VI) Department, Government of Telangana",
+      "title": "Special Development Fund — Nalgonda Municipality Works (₹233.82 Crore)",
+      "pdfUrl": "https://kancharlabhupalreddy.in/documents/go-rt-no-244-nalgonda-special-development-fund-2022.pdf"
+    },
+    {
+      "goNumber": "G.O.Rt.No.762",
+      "date": "29-09-2023",
+      "department": "MA&UD (UBS) Department, Government of Telangana",
+      "title": "AMRUT 2.0 Water Supply & Sewerage Projects — Package II Nalgonda & Khammam PH Divisions (₹1,758.360 Crore)",
+      "pdfUrl": "https://kancharlabhupalreddy.in/documents/go-rt-no-762-amrut-2-0-nalgonda-2023.pdf"
+    }
+  ],
+  "developmentInitiatives": [
+    {
+      "title": "Government Medical College near SLBC",
+      "category": "Healthcare",
+      "location": "Near SLBC, Nalgonda",
+      "status": "Nearing Completion",
+      "description": "Government Medical College near SLBC."
+    },
+    {
+      "title": "Nalgonda IT Tower",
+      "category": "Public Institutions",
+      "location": "Nalgonda Town",
+      "status": "Completed / Inauguration",
+      "description": "IT Tower — Construction completed and being inaugurated."
+    },
+    {
+      "title": "Nalgonda Kalabharati Auditorium",
+      "category": "Public Institutions",
+      "location": "Nalgonda",
+      "status": "Ready for Foundation Stone",
+      "description": "Construction of Nalgonda Kalabharati — Ready for foundation stone laying."
+    },
+    {
+      "title": "NAM BT Road: Polytechnic College to Udaya Samudram",
+      "category": "Roads and Transportation",
+      "location": "Polytechnic College to Udaya Samudram",
+      "status": "Under Construction",
+      "description": "NAM BT Road from Polytechnic College to Udaya Samudram sanctioned and under construction."
+    },
+    {
+      "title": "Vallabharao Cheruvu Tank Beautification (ULB)",
+      "category": "Irrigation",
+      "location": "Vallabharao Cheruvu, Nalgonda",
+      "status": "Completed",
+      "description": "Beautification of Vallabharao Cheruvu (Tank) under ULB — Completed."
+    },
+    {
+      "title": "Udaya Samudram Tank Bund Widening & Beautification",
+      "category": "Irrigation",
+      "location": "Udaya Samudram / Panagal",
+      "status": "Ready for Foundation Stone",
+      "description": "Udaya Samudram Tank Bund widening and beautification sanctioned and ready for foundation stone laying."
+    },
+    {
+      "title": "CC Roads & Drains across 48 Municipal Wards (LRS & General Fund)",
+      "category": "Drainage and Underground Drainage",
+      "location": "48 Wards, Nalgonda Municipality",
+      "status": "Completed",
+      "description": "Construction of CC roads and drainages across 48 wards from LRS funds and General Fund — Completed."
+    },
+    {
+      "title": "Underground Drainage (UGD) Regularization",
+      "category": "Drainage and Underground Drainage",
+      "location": "Nalgonda Town",
+      "status": "Final Stage",
+      "description": "Streamlining and regularization of Underground Drainage (UGD) — In final stage of construction."
+    },
+    {
+      "title": "Sanctioned UGD, Storm Water & Internal Roads Package",
+      "category": "Drainage and Underground Drainage",
+      "location": "Nalgonda Town",
+      "status": "Sanctioned",
+      "description": "Sanctioned allocations for Underground Drainage (UGD), for Storm Water drainage, and for internal roads construction."
+    },
+    {
+      "title": "CM Relief Fund (CMRF & LOC) Assistance & Constituency Overview",
+      "category": "Welfare and Public Assistance",
+      "location": "Nalgonda Constituency",
+      "status": "Disbursed / Under Review",
+      "description": "Out of 8,700 CMRF & LOC applications forwarded, 6,970 beneficiaries received with remaining cases under review. (Brochure also appends statement that works were undertaken in Nalgonda constituency from 2018–2023.)"
+    },
+    {
+      "title": "Village Internal CC Roads under SDF",
+      "category": "Rural Development",
+      "location": "Villages in Nalgonda Constituency",
+      "status": "Completed",
+      "description": "Village internal CC roads completed through Special Development Fund (SDF)."
+    },
+    {
+      "title": "Rural Roads under MGNREGS",
+      "category": "Rural Development",
+      "location": "Rural Areas, Nalgonda Constituency",
+      "status": "Completed",
+      "description": "Rural roads completed through MGNREGS funds."
+    },
+    {
+      "title": "Kalyana Lakshmi & Shaadi Mubarak Beneficiary Assistance",
+      "category": "Welfare and Public Assistance",
+      "location": "Nalgonda Constituency",
+      "status": "Disbursed",
+      "description": "Under Kalyana Lakshmi and Shaadi Mubarak schemes, 54 Lakh 64 Thousand distributed to 10,253 beneficiaries."
+    },
+    {
+      "title": "Integrated Shopping Complex & Veg/Non-Veg Markets",
+      "category": "Municipal Infrastructure",
+      "location": "Nalgonda Town",
+      "status": "Completed",
+      "description": "Integrated shopping complex, beat market, and vegetarian & non-vegetarian markets completed."
+    },
+    {
+      "title": "Urban Bypass & Collectorate Link Roads",
+      "category": "Roads and Transportation",
+      "location": "Marriguda Bypass, SLN Colony, Munugode Bypass, Peddabanda–Collectorate",
+      "status": "Completed",
+      "description": "Hyderabad Road to Marriguda Bypass (2.6 km), SLN Colony Bypass to Munugode Bypass (1.3 km), long-pending Vidya Bharati School to Indira Gandhi Statue bypass road, and Peddabanda to Collectorate (0.7 km) — total work completed."
+    },
+    {
+      "title": "Nagarjuna Government College (NG College) Modern Building",
+      "category": "Education",
+      "location": "Nagarjuna Government College, Nalgonda",
+      "status": "Phase 1 Completed / Phase 2 Under Construction",
+      "description": "Modern building construction for Nagarjuna Government College; Phase 1 completed and Phase 2 under construction."
+    },
+    {
+      "title": "Marrigudem Bypass Road Flyover",
+      "category": "Roads and Transportation",
+      "location": "Marrigudem Bypass Road",
+      "status": "Under Construction",
+      "description": "Flyover construction on Marrigudem Bypass Road."
+    },
+    {
+      "title": "R&B District Office Building",
+      "category": "Public Institutions",
+      "location": "Nalgonda",
+      "status": "Under Construction",
+      "description": "Roads & Buildings (R&B) District Office, under construction."
+    },
+    {
+      "title": "R&B Guest House",
+      "category": "Public Institutions",
+      "location": "Nalgonda",
+      "status": "Under Construction",
+      "description": "Roads & Buildings (R&B) Guest House, under construction."
+    },
+    {
+      "title": "Town & Village CC Roads — Phase 1 (SDF)",
+      "category": "Roads and Transportation",
+      "location": "Nalgonda Town & Villages",
+      "status": "Completed",
+      "description": "Phase 1 CC road construction in town and villages completed from SDF funds."
+    },
+    {
+      "title": "Villages & Mandal Headquarters CC Roads — Phase 2 (SDF)",
+      "category": "Rural Development",
+      "location": "Villages & Mandal Headquarters",
+      "status": "Completed",
+      "description": "Phase 2 CC road construction in villages and mandal headquarters completed from SDF funds."
+    },
+    {
+      "title": "Town Storm / Flood Water Drains (SDF)",
+      "category": "Drainage and Underground Drainage",
+      "location": "Nalgonda Town",
+      "status": "Final Stage",
+      "description": "Construction of storm/flood water drains in Nalgonda town from SDF funds."
+    },
+    {
+      "title": "New Bridge over Mamidala Vagu",
+      "category": "Roads and Transportation",
+      "location": "Mamidala Vagu",
+      "status": "Nearing Completion",
+      "description": "New bridge across Mamidala Vagu stream."
+    },
+    {
+      "title": "4-Lane Road: Kesharajupalli to Anishetti Duppalapalli",
+      "category": "Roads and Transportation",
+      "location": "Kesharajupalli to Anishetti Duppalapalli",
+      "status": "Completed",
+      "description": "4-lane road construction from Kesharajupalli to Anishetti Duppalapalli completed."
+    },
+    {
+      "title": "Road Widening & Beautification: Vivekananda Statue to Collectorate",
+      "category": "Roads and Transportation",
+      "location": "Swami Vivekananda Statue to Collector's Office",
+      "status": "Final Stage",
+      "description": "Road widening and beautification from Swami Vivekananda Statue to the Collector's Office."
+    },
+    {
+      "title": "Town Junction Beautification — Phase 1 & 2",
+      "category": "Municipal Infrastructure",
+      "location": "Nalgonda Town Junctions",
+      "status": "Completed",
+      "description": "Beautification works at town road junctions Phase 1 & 2 — Completed."
+    },
+    {
+      "title": "6-Lane & 4-Lane Arterial Roads and Median Lighting",
+      "category": "Roads and Transportation",
+      "location": "DEO Office – Collectorate – Kesharajupalli – Sagar Junction – Kathalagudem",
+      "status": "In Progress",
+      "description": "6-lane road from DEO Office to Collectorate, median central lighting from Collectorate to Kesharajupalli, and 4-lane road from Sagar Junction to Kathalagudem works in progress."
+    },
+    {
+      "title": "NH 4-Lane Road (Udaya Samudram–SLBC) & Indira Gandhi Junction Flyover",
+      "category": "Roads and Transportation",
+      "location": "Udaya Samudram to SLBC / Indira Gandhi Statue Junction",
+      "status": "Flyover Completed / Road Under Construction",
+      "description": "4-lane National Highway road from Udaya Samudram to SLBC under construction; highway flyover at Indira Gandhi statue completed."
+    },
+    {
+      "title": "Welcome Arches (Swagatha Thoranalu) at 6 Locations",
+      "category": "Municipal Infrastructure",
+      "location": "6 Locations in Nalgonda",
+      "status": "Completed",
+      "description": "Construction of 6 welcome arches (Swagatha Thoranalu) across entry points — Completed."
+    },
+    {
+      "title": "Foot Overbridges at IT Hub, Bus Stand & Clock Tower",
+      "category": "Roads and Transportation",
+      "location": "IT Hub, Bus Stand, Clock Tower Center",
+      "status": "Tender Process",
+      "description": "Foot overbridge construction near IT Hub, Bus Stand, and Gadiyaram (Clock Tower) Center, in tender process."
+    },
+    {
+      "title": "Installation of Bronze Statues at Major Junctions",
+      "category": "Municipal Infrastructure",
+      "location": "Marriguda Bypass, NG College, DEO Office, Bus Stand, Sagar X Road, Collectorate",
+      "status": "Partially Completed / Under Construction",
+      "description": "Installation of bronze statues: Gautama Buddha (Marriguda Bypass), Babu Jagjivan Ram (NG College), Dr. B.R. Ambedkar (DEO Office), Subhash Chandra Bose (Bus Stand) completed; Sardar Vallabhbhai Patel (Sagar X Road), Dr. APJ Abdul Kalam (Collectorate Junction) and others under construction."
+    },
+    {
+      "title": "CC Roads: I-Town Police Station to Pathabasthi Phool Idgah",
+      "category": "Roads and Transportation",
+      "location": "I-Town Police Station to Pathabasthi Phool Idgah",
+      "status": "Completed",
+      "description": "CC road works from I-Town Police Station to Old City Phool Idgah completed."
+    },
+    {
+      "title": "Rythu Bazaar near Govt. Boys Junior College",
+      "category": "Agriculture",
+      "location": "Near Govt. Boys Junior College, Nalgonda",
+      "status": "Completed",
+      "description": "Rythu Bazaar (farmers' market) near Government Boys Junior College — Construction completed."
+    },
+    {
+      "title": "Vaikunthadhamam (Hindupur)",
+      "category": "Municipal Infrastructure",
+      "location": "Hindupur, Nalgonda",
+      "status": "Nearing Completion",
+      "description": "Vaikunthadhamam (crematorium) at Hindupur, construction nearing completion."
+    },
+    {
+      "title": "Nilagiri Urban Oxygen Park at Cherlapally",
+      "category": "Municipal Infrastructure",
+      "location": "Cherlapally, Nalgonda",
+      "status": "Completed",
+      "description": "Nilagiri Urban Oxygen Park near Cherlapally — Construction completed."
+    },
+    {
+      "title": "Renovation of Rajiv and Ramnagar Parks",
+      "category": "Municipal Infrastructure",
+      "location": "Rajiv Park & Ramnagar Park, Nalgonda",
+      "status": "Completed",
+      "description": "Renovation of Rajiv Park and Ramnagar Park — Completed."
+    },
+    {
+      "title": "Indoor Stadium & Swimming Pool Reconstruction",
+      "category": "Other Infrastructure",
+      "location": "Nalgonda Town",
+      "status": "Completed",
+      "description": "Reconstruction and renovation works of Indoor Stadium and Swimming Pool — Completed."
+    },
+    {
+      "title": "Town Graveyard Development",
+      "category": "Municipal Infrastructure",
+      "location": "Nalgonda Town",
+      "status": "Completed",
+      "description": "Town Graveyard works completed."
+    },
+    {
+      "title": "Town Internal Parks",
+      "category": "Municipal Infrastructure",
+      "location": "Nalgonda Town",
+      "status": "Completed",
+      "description": "Town internal neighborhood parks completed."
+    },
+    {
+      "title": "60 Open Gyms across Nalgonda Town",
+      "category": "Municipal Infrastructure",
+      "location": "60 Locations, Nalgonda Town",
+      "status": "Completed",
+      "description": "Establishment of open-air gyms at 60 designated locations across town — Completed."
+    },
+    {
+      "title": "Permanent Helipad near Collectorate",
+      "category": "Other Infrastructure",
+      "location": "Near Collector's Office, Nalgonda",
+      "status": "Under Construction",
+      "description": "Permanent helipad construction near the Collector's Office, under construction."
+    },
+    {
+      "title": "Underground Drain: Balaji Colony to Collectorate",
+      "category": "Drainage and Underground Drainage",
+      "location": "Balaji Colony to Collectorate",
+      "status": "Under Construction",
+      "description": "Underground drainage construction from Balaji Colony to Collectorate, under construction."
+    },
+    {
+      "title": "DMFT Sanitation Vehicles & Rural Civil Works",
+      "category": "Rural Development",
+      "location": "Nalgonda Town & Rural Areas",
+      "status": "Completed",
+      "description": "Autos and tractors for Nalgonda town, plus CC roads, culverts, and check dams in rural areas via DMFT funds — Completed."
+    },
+    {
+      "title": "Pattana Pragathi Sanitation & Civic Vehicles",
+      "category": "Municipal Infrastructure",
+      "location": "Nalgonda Municipality",
+      "status": "Completed",
+      "description": "Procurement of Mahaprasthanam vehicles, dozers, and sweeping machines using Pattana Pragathi funds."
+    },
+    {
+      "title": "31 Gram Panchayat Buildings",
+      "category": "Rural Development",
+      "location": "31 Gram Panchayats, Nalgonda Constituency",
+      "status": "Sanctioned",
+      "description": "sanctioned for construction of 31 Gram Panchayat office buildings."
+    },
+    {
+      "title": "Community Halls, GP Compound Walls & Formation Roads",
+      "category": "Rural Development",
+      "location": "Nalgonda Constituency",
+      "status": "Under Construction",
+      "description": "sanctioned for community halls, Gram Panchayat compound walls, and formation roads across the constituency; under construction."
+    },
+    {
+      "title": "Christian Graveyard at Vinayaka Nagar",
+      "category": "Municipal Infrastructure",
+      "location": "Vinayaka Nagar, Nalgonda",
+      "status": "Tender Process",
+      "description": "Christian Graveyard development at Vinayaka Nagar, in tender process."
+    },
+    {
+      "title": "Muslim Graveyard near Idgah",
+      "category": "Municipal Infrastructure",
+      "location": "Near Idgah, Nalgonda",
+      "status": "Tender Process",
+      "description": "Muslim Graveyard development near Idgah, in tender process."
+    },
+    {
+      "title": "Vaikunthadhamams (Gollaguda & Polytechnic College)",
+      "category": "Municipal Infrastructure",
+      "location": "Gollaguda & Polytechnic College, Nalgonda",
+      "status": "Under Construction",
+      "description": "Vaikunthadhamams at Gollaguda and Polytechnic College, under construction."
+    },
+    {
+      "title": "Mekala Abhinav Outdoor Stadium Upgradation",
+      "category": "Other Infrastructure",
+      "location": "Mekala Abhinav Outdoor Stadium, Nalgonda",
+      "status": "Tender Process",
+      "description": "Upgradation works for Mekala Abhinav Outdoor Stadium — Proposals."
+    },
+    {
+      "title": "Rythu Bandhu Farm Investment Support (2018 Yasangi – 9 Installments)",
+      "category": "Agriculture",
+      "location": "Nalgonda Constituency",
+      "status": "Disbursed",
+      "description": "Under Rythu Bandhu from Yasangi 2018 across 9 installments to 59,435 farmers:printed in brochure (printed figure preserved verbatim; requires primary treasury verification)."
+    },
+    {
+      "title": "Rythu Bima Farmer Insurance Payouts",
+      "category": "Agriculture",
+      "location": "Nalgonda Constituency",
+      "status": "Disbursed",
+      "description": "Under Rythu Bima, distributed to 544 beneficiary farmer families ( per family)."
+    },
+    {
+      "title": "BRS Party Insurance Wing Assistance",
+      "category": "Welfare and Public Assistance",
+      "location": "Nalgonda Constituency",
+      "status": "Disbursed",
+      "description": "From BRS Party Insurance Wing, distributed to 45 affected beneficiaries ( per beneficiary)."
+    },
+    {
+      "title": "Mana Ooru – Mana Badi School Infrastructure (67 Schools)",
+      "category": "Education",
+      "location": "67 Schools, Nalgonda Constituency",
+      "status": "Undertaken / Completed",
+      "description": "School infrastructure creation and beautification across 67 schools in Nalgonda constituency under 'Mana Ooru - Mana Badi' at a printed expenditure."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "kancharla-bhupal-reddy-portrait",
+      "title": "Kancharla Bhupal Reddy — Official Portrait",
+      "caption": "Kancharla Bhupal Reddy, Former MLA of Nalgonda Assembly Constituency, Telangana.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-bouquet-jagadish-reddy",
+      "title": "Presenting Bouquet to K. Chandrashekar Rao with Jagadish Reddy",
+      "caption": "Kancharla Bhupal Reddy greeting BRS President K. Chandrashekar Rao alongside G. Jagadish Reddy.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-jagadish-reddy.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-b-form-jagadish-reddy",
+      "title": "Receiving BRS Constituency Authorization from KCR",
+      "caption": "Kancharla Bhupal Reddy receiving official BRS party nomination papers from K. Chandrashekar Rao in the presence of G. Jagadish Reddy.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-b-form-jagadish-reddy.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-ktr-stage-discussion",
+      "title": "Kancharla Bhupal Reddy & K.T. Rama Rao Reviewing Constituency Notes",
+      "caption": "Kancharla Bhupal Reddy and BRS Working President K.T. Rama Rao reviewing constituency documents together on stage.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-stage-discussion-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-leadership-meeting",
+      "title": "Kancharla Bhupal Reddy with KCR & BRS Leadership",
+      "caption": "Kancharla Bhupal Reddy with K. Chandrashekar Rao and party leaders during a leadership meeting.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-leadership-meeting-telangana.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-petition-review",
+      "title": "Briefing KCR on Nalgonda Constituency Representations",
+      "caption": "K. Chandrashekar Rao reviewing Nalgonda Constituency representations submitted by Kancharla Bhupal Reddy alongside G. Jagadish Reddy.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-petition-review-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-ktr-campaign-stage",
+      "title": "With K.T. Rama Rao at Nalgonda Public Event",
+      "caption": "Kancharla Bhupal Reddy greeting BRS Working President K.T. Rama Rao on stage during a Nalgonda public outreach programme.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-campaign-stage-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-official-portrait",
+      "title": "Kancharla Bhupal Reddy with K. Chandrashekar Rao",
+      "caption": "Official photograph of Kancharla Bhupal Reddy alongside former Chief Minister and BRS President K. Chandrashekar Rao.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-official-portrait-telangana.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-trs-corridor-walk",
+      "title": "Walking with K. Chandrashekar Rao in Party Scarves",
+      "caption": "Kancharla Bhupal Reddy walking alongside BRS President K. Chandrashekar Rao in ceremonial TRS scarves.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-trs-corridor-walk.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-stage-greeting",
+      "title": "Greeting K. Chandrashekar Rao on Nalgonda Sabha Stage",
+      "caption": "Kancharla Bhupal Reddy respectfully greeting K. Chandrashekar Rao on stage at a Nalgonda public meeting.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-stage-greeting-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-podium-address",
+      "title": "Alongside KCR During Public Address in Nalgonda",
+      "caption": "Kancharla Bhupal Reddy standing behind K. Chandrashekar Rao as he addresses a public gathering from the podium.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-podium-address-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-brs-leaders-meeting",
+      "title": "Nalgonda BRS Leaders Meeting with KCR",
+      "caption": "Kancharla Bhupal Reddy and Nalgonda BRS leaders meeting with K. Chandrashekar Rao.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-brs-leaders-meeting.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-group-portrait",
+      "title": "With KCR & Telangana Party Leadership",
+      "caption": "Kancharla Bhupal Reddy posing alongside K. Chandrashekar Rao and party leaders.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-group-portrait-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-ktr-poster",
+      "title": "BRS Leadership Tribute — KCR, KTR & Kancharla Bhupal Reddy",
+      "caption": "BRS graphic featuring K. Chandrashekar Rao and Kancharla Bhupal Reddy with K.T. Rama Rao and party leadership.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-ktr-poster-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-ceremonial-shawl",
+      "title": "Kancharla Bhupal Reddy Honoured at Community Event",
+      "caption": "Kancharla Bhupal Reddy felicitated with a ceremonial shawl during community celebrations in Nalgonda.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ceremonial-shawl-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-bouquet-indoors",
+      "title": "Indoor Reception with KCR and Senior Leaders",
+      "caption": "Kancharla Bhupal Reddy alongside K. Chandrashekar Rao during an indoor reception.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-bouquet-indoors-telangana.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-warm-meeting",
+      "title": "Kancharla Bhupal Reddy Warm Interaction with KCR",
+      "caption": "BRS President K. Chandrashekar Rao warmly greeting Kancharla Bhupal Reddy.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-warm-meeting-telangana.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-ktr-handshake",
+      "title": "Kancharla Bhupal Reddy Greeting K.T. Rama Rao",
+      "caption": "Kancharla Bhupal Reddy shaking hands with BRS Working President K.T. Rama Rao during a party leadership meeting.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-ktr-handshake-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-medical-college-it-hub",
+      "title": "Kancharla Bhupal Reddy — Nalgonda Medical College & IT Hub Showcase",
+      "caption": "Kancharla Bhupal Reddy featured alongside Nalgonda Government Medical College and Nalgonda IT Hub infrastructure milestones.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-medical-college-it-hub.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-na-nalgonda-na-badhyatha",
+      "title": "Kancharla Bhupal Reddy — Na Nalgonda Na Badhyatha",
+      "caption": "Kancharla Bhupal Reddy campaign portrait featuring the Telugu message \"Na Nalgonda Na Badhyatha\" (My Nalgonda, My Responsibility).",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-peoples-leader",
+      "title": "Kancharla Bhupal Reddy — Peoples Leader Portrait",
+      "caption": "Kancharla Bhupal Reddy wearing traditional white shirt and ceremonial pink and gold shawl.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-peoples-leader-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-supporter-tribute-artwork",
+      "title": "Kancharla Bhupal Reddy — Supporter Tribute Artwork",
+      "caption": "Digital tribute artwork created by supporters featuring Kancharla Bhupal Reddy.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-supporter-tribute-artwork-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-brs-telangana-leadership",
+      "title": "Kancharla Bhupal Reddy — BRS Telangana Leadership Graphic",
+      "caption": "BRS Telangana leadership poster featuring Kancharla Bhupal Reddy and K. Chandrashekar Rao.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-telangana-leadership-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kanagal-farmers",
+      "title": "Inspecting Paddy Fields with Farmers in Kanagal Mandal",
+      "caption": "Kancharla Bhupal Reddy inspecting paddy crops and substation logbooks with farmers in Telakantigudem, Kanagal Mandal, Nalgonda Constituency.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kanagal-farmers-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-bike-rally",
+      "title": "Nalgonda Constituency Bike Rally",
+      "caption": "Kancharla Bhupal Reddy leading a massive public campaign rally across Nalgonda Constituency.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-bike-rally.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-hospital-visit",
+      "title": "Nalgonda Government Hospital Inspection",
+      "caption": "Kancharla Bhupal Reddy interacting with patients and reviewing healthcare services at Nalgonda Government General Hospital.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-hospital-visit.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-brs-outreach",
+      "title": "Kancharla Bhupal Reddy — BRS Public Outreach",
+      "caption": "Kancharla Bhupal Reddy wearing the pink BRS party stole during constituency outreach.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-nalgonda-outreach.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-public-address",
+      "title": "Addressing Citizens in Nalgonda Constituency",
+      "caption": "Kancharla Bhupal Reddy addressing residents and party workers from an open campaign vehicle in Nalgonda.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-public-address.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-kcr-sabha",
+      "title": "Nalgonda Praja Ashirwada Sabha with KCR",
+      "caption": "Kancharla Bhupal Reddy with BRS President K. Chandrashekar Rao addressing a large public gathering in Nalgonda.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-kcr-nalgonda-sabha.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-brs-leadership",
+      "title": "With BRS Senior Leadership",
+      "caption": "Kancharla Bhupal Reddy meeting with BRS Working President K.T. Rama Rao and senior leaders.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-brs-leadership-nalgonda.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-press-meet",
+      "title": "Press Briefing in Nalgonda Constituency",
+      "caption": "Kancharla Bhupal Reddy addressing regional media on Nalgonda Constituency issues alongside party leaders.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-press-meet.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-municipal-meeting",
+      "title": "Nalgonda Constituency Party Strategy Meet",
+      "caption": "Kancharla Bhupal Reddy reviewing municipal and constituency preparations with BRS cadre in Nalgonda.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-municipal-meeting.jpg"
+    },
+    {
+      "id": "kancharla-bhupal-reddy-cadre-joining",
+      "title": "Welcoming Local Leaders into BRS in Nalgonda",
+      "caption": "Kancharla Bhupal Reddy welcoming new members into the Bharat Rashtra Samithi in Nalgonda.",
+      "image": "https://kancharlabhupalreddy.in/images/gallery/kancharla-bhupal-reddy-nalgonda-cadre-joining.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "EllmDkiqfg8",
+      "title": "MLA Kancharla Bhupal Reddy Face-to-Face on Nalgonda IT Hub | Minister KTR | T News",
+      "channel": "T News Telugu",
+      "category": "Development Visits",
+      "url": "https://www.youtube.com/watch?v=EllmDkiqfg8",
+      "thumbnail": "https://i.ytimg.com/vi/EllmDkiqfg8/hqdefault.jpg"
+    },
+    {
+      "id": "ss1f_YzGG8o",
+      "title": "Nalgonda MLA Kancharla Bhupal Reddy Exclusive Interview | Mic TV Interviews",
+      "channel": "Mic TV Interviews",
+      "category": "Interviews",
+      "url": "https://www.youtube.com/watch?v=ss1f_YzGG8o",
+      "thumbnail": "https://i.ytimg.com/vi/ss1f_YzGG8o/hqdefault.jpg"
+    },
+    {
+      "id": "GqjmccEjCQI",
+      "title": "BRS MLA Kancharla Bhupal Reddy Exclusive Interview | Nalgonda Politics | Mic TV News",
+      "channel": "Mic TV News",
+      "category": "Interviews",
+      "url": "https://www.youtube.com/watch?v=GqjmccEjCQI",
+      "thumbnail": "https://i.ytimg.com/vi/GqjmccEjCQI/hqdefault.jpg"
+    },
+    {
+      "id": "CUuxLImK1co",
+      "title": "Kancharla Bhupal Reddy Comments on Nalgonda Development Claims | T News",
+      "channel": "T News Telugu",
+      "category": "Press Meets",
+      "url": "https://www.youtube.com/watch?v=CUuxLImK1co",
+      "thumbnail": "https://i.ytimg.com/vi/CUuxLImK1co/hqdefault.jpg"
+    },
+    {
+      "id": "uS1fw7VR6jk",
+      "title": "నల్గొండ ఎమ్మెల్యే కంచర్ల భూపాల్ రెడ్డి ప్రెస్ మీట్ | Nalgonda Press Meet",
+      "channel": "Telangana Muchatlu",
+      "category": "Press Meets",
+      "url": "https://www.youtube.com/watch?v=uS1fw7VR6jk",
+      "thumbnail": "https://i.ytimg.com/vi/uS1fw7VR6jk/hqdefault.jpg"
+    },
+    {
+      "id": "GLUlY9KcN5s",
+      "title": "Kancharla Bhupal Reddy Press Meet at Nalgonda | TR9 Telugu Live TV",
+      "channel": "TR9 Telugu Live TV",
+      "category": "Press Meets",
+      "url": "https://www.youtube.com/watch?v=GLUlY9KcN5s",
+      "thumbnail": "https://i.ytimg.com/vi/GLUlY9KcN5s/hqdefault.jpg"
+    },
+    {
+      "id": "KTT5m1Epioo",
+      "title": "Kancharla Bhupal Reddy Speech at BRS Sarpanches Honour Meeting in Nalgonda | T News",
+      "channel": "T News Telugu",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=KTT5m1Epioo",
+      "thumbnail": "https://i.ytimg.com/vi/KTT5m1Epioo/hqdefault.jpg"
+    },
+    {
+      "id": "rbTRWKKsQxc",
+      "title": "Kancharla Bhupal Reddy Address at KTR Nalgonda Public Meeting | BIG TV",
+      "channel": "BIG TV Telugu Live",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=rbTRWKKsQxc",
+      "thumbnail": "https://i.ytimg.com/vi/rbTRWKKsQxc/hqdefault.jpg"
+    },
+    {
+      "id": "Ad7j4yDawE0",
+      "title": "జర్నలిస్టుల ఇళ్ల స్థలాలకోసం కలెక్టరేట్ వద్ద నిరాహార దీక్షలకు మద్దతుపలికిన కంచర్ల భూపాల్ రెడ్డి గారు",
+      "channel": "RSLn Sharma",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=Ad7j4yDawE0",
+      "thumbnail": "https://i.ytimg.com/vi/Ad7j4yDawE0/hqdefault.jpg"
+    },
+    {
+      "id": "-kZEGmdEKrE",
+      "title": "కంచర్ల వంటా వార్పు నల్లగొండ",
+      "channel": "RSLn Sharma",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=-kZEGmdEKrE",
+      "thumbnail": "https://i.ytimg.com/vi/-kZEGmdEKrE/hqdefault.jpg"
+    },
+    {
+      "id": "4MSpkhnyXdw",
+      "title": "విద్యార్థులు యువకులతో కాంగ్రెస్ వెయ్యి రోజుల విఫల పాలనపై ర్యాలీ సభ",
+      "channel": "RSLn Sharma",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=4MSpkhnyXdw",
+      "thumbnail": "https://i.ytimg.com/vi/4MSpkhnyXdw/hqdefault.jpg"
+    },
+    {
+      "id": "RjCAYprwTII",
+      "title": "కంచర్ల పాట నల్లగొండ గద్దర్ నోట",
+      "channel": "RSLn Sharma",
+      "category": "Speeches & Events",
+      "url": "https://www.youtube.com/watch?v=RjCAYprwTII",
+      "thumbnail": "https://i.ytimg.com/vi/RjCAYprwTII/hqdefault.jpg"
+    }
+  ],
+  "developer": {
+    "name": "Venkat Asrith Konam",
+    "role": "Full Stack MERN Application Developer & Web Designer",
+    "linkedin": "https://www.linkedin.com/in/venkat-asrith-konam-9a7b57284",
+    "image": "https://kancharlabhupalreddy.in/images/developer/venkat-asrith-konam.png"
+  }
+}

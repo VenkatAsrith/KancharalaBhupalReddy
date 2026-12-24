@@ -14,10 +14,13 @@ export function AboutPage() {
   return (
     <>
       <SeoHead
-        titleEn="Biography — Kancharla Bhupal Reddy | Nalgonda Constituency"
+        titleEn="Biography — Kancharla Bhupal Reddy | Former MLA, Nalgonda Constituency"
         titleTe="జీవిత చరిత్ర — కంచర్ల భూపాల్ రెడ్డి | నల్లగొండ నియోజకవర్గం"
-        descriptionEn="Biography, education, public responsibilities, and leadership journey of Kancharla Bhupal Reddy, Former MLA of Nalgonda Constituency."
-        descriptionTe="నల్లగొండ నియోజకవర్గ మాజీ శాసన సభ్యులు కంచర్ల భూపాల్ రెడ్డి జీవిత చరిత్ర, విద్యాభ్యాసం మరియు ప్రజా సేవా ప్రస్థానం."
+        descriptionEn="Verified biography, education (ZPHS Urumadla, Ravi College Chityala, Nizam College Hyderabad B.Com), family, and public responsibilities of Kancharla Bhupal Reddy, Former MLA of Nalgonda Constituency."
+        descriptionTe="నల్లగొండ నియోజకవర్గ మాజీ శాసన సభ్యులు కంచర్ల భూపాల్ రెడ్డి జీవిత చరిత్ర, విద్యాభ్యాసం (ZPHS ఉరుమడ్ల, నిజాం కాలేజ్) మరియు ప్రజా సేవా ప్రస్థానం."
+        keywordsEn="Kancharla Bhupal Reddy biography, Kancharala Bhupal Reddy life history, Kancharla Bhupal Reddy Urumadla, Kancharla Bhupal Reddy education Nizam College, Nalgonda Former MLA Kancharla Bhupal Reddy"
+        keywordsTe="కంచర్ల భూపాల్ రెడ్డి జీవిత చరిత్ర, కంచర్ల భూపాల్ రెడ్డి ఉరుమడ్ల, నల్లగొండ మాజీ ఎమ్మెల్యే జీవిత చరిత్ర"
+        image="/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg"
         path="/about"
       />
 
@@ -41,18 +44,18 @@ export function AboutPage() {
             <div className="lg:col-span-5">
               <div className="sticky top-24 space-y-6">
                 <div className="overflow-hidden rounded bg-background p-2 shadow-card">
-                  <div className="aspect-[3/4] overflow-hidden rounded">
+                  <div className="aspect-square overflow-hidden rounded">
                     <ResponsiveImage
-                      src="/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait-960.webp"
-                      fallbackSrc="/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait.jpg"
-                      srcSet="/images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait-480.webp 480w, /images/gallery/kancharla-bhupal-reddy-nalgonda-mla-portrait-960.webp 960w"
+                      src="/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha-960.webp"
+                      fallbackSrc="/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha.jpg"
+                      srcSet="/images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha-480.webp 480w, /images/gallery/kancharla-bhupal-reddy-na-nalgonda-na-badhyatha-960.webp 960w"
                       sizes="(max-width: 1024px) 100vw, 420px"
                       alt={
                         isTe
-                          ? 'కంచర్ల భూపాల్ రెడ్డి అధికారిక చిత్రం'
-                          : 'Kancharla Bhupal Reddy portrait'
+                          ? 'కంచర్ల భూపాల్ రెడ్డి — నా నల్లగొండ నా బాధ్యత చిత్రం'
+                          : 'Kancharla Bhupal Reddy — Na Nalgonda Na Badhyatha'
                       }
-                      className="h-full w-full object-cover object-top"
+                      className="h-full w-full object-cover object-center"
                       loading="eager"
                     />
                   </div>

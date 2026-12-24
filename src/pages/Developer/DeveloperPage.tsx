@@ -30,8 +30,10 @@ export function DeveloperPage() {
     '@type': 'Person',
     name: 'Venkat Asrith Konam',
     jobTitle: 'Full Stack MERN Application Developer & Web Designer',
+    image: 'https://kancharlabhupalreddy.in/images/developer/venkat-asrith-konam.png',
     url: LINKEDIN_URL,
     sameAs: [LINKEDIN_URL],
+    knowsAbout: TECH_STACK,
   };
 
   return (
@@ -39,9 +41,11 @@ export function DeveloperPage() {
       <SeoHead
         titleEn="Developer — Venkat Asrith Konam | Full Stack MERN Application"
         titleTe="డెవలపర్ — వెంకట్ ఆశ్రిత్ కోణం | ఫుల్ స్టాక్ MERN అప్లికేషన్"
-        descriptionEn="Venkat Asrith Konam — Full Stack MERN Application Developer & Website Design. Connect directly on LinkedIn."
+        descriptionEn="Venkat Asrith Konam — Full Stack MERN Application Developer & Website Design for Kancharla Bhupal Reddy Official Website. Connect directly on LinkedIn."
         descriptionTe="ఫుల్ స్టాక్ MERN అప్లికేషన్ రూపకల్పన మరియు అభివృద్ధి — వెంకట్ ఆశ్రిత్ కోణం (LinkedIn)."
-        keywordsEn="Venkat Asrith Konam, Venkat Asrith Konam LinkedIn, Full Stack MERN Application, Kancharla Bhupal Reddy Website Developer"
+        keywordsEn="Venkat Asrith Konam, Venkat Asrith Konam LinkedIn, Full Stack MERN Application Developer, MongoDB Express React Node Developer Telangana, Kancharla Bhupal Reddy Website Developer"
+        keywordsTe="వెంకట్ ఆశ్రిత్ కోణం, ఫుల్ స్టాక్ MERN డెవలపర్, కంచర్ల భూపాల్ రెడ్డి వెబ్‌సైట్ డెవలపర్"
+        image="/images/developer/venkat-asrith-konam.png"
         path="/developer"
         structuredData={personSchema}
       />
@@ -58,11 +62,17 @@ export function DeveloperPage() {
 
           <div className="mt-8 rounded-2xl border border-border bg-white p-8 sm:p-10 shadow-card">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-              <div
-                aria-label="Venkat Asrith Konam initials avatar"
-                className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-2 border-primary bg-dark text-xl font-extrabold tracking-wider text-white"
-              >
-                VAK
+              <div className="h-24 w-24 shrink-0 overflow-hidden rounded-full border-2 border-primary bg-dark shadow-card">
+                <picture>
+                  <source srcSet="/images/developer/venkat-asrith-konam.webp" type="image/webp" />
+                  <img
+                    src="/images/developer/venkat-asrith-konam.png"
+                    alt="Venkat Asrith Konam — Full Stack MERN Application Developer"
+                    width={100}
+                    height={100}
+                    className="h-full w-full object-cover object-top"
+                  />
+                </picture>
               </div>
 
               <div>

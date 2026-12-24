@@ -22,6 +22,11 @@ const DevelopmentPage = lazy(() =>
     default: m.DevelopmentPage,
   })),
 );
+const GovernmentOrdersPage = lazy(() =>
+  import('./pages/GovernmentOrders/GovernmentOrdersPage').then((m) => ({
+    default: m.GovernmentOrdersPage,
+  })),
+);
 const GalleryPage = lazy(() =>
   import('./pages/Gallery/GalleryPage').then((m) => ({ default: m.GalleryPage })),
 );
@@ -64,6 +69,7 @@ export default function App() {
               <Route path="/political-journey" element={<PoliticalJourneyPage />} />
               <Route path="/nalgonda" element={<NalgondaPage />} />
               <Route path="/development" element={<DevelopmentPage />} />
+              <Route path="/government-orders" element={<GovernmentOrdersPage />} />
               <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/news" element={<NewsPage />} />
               <Route path="/videos" element={<VideosPage />} />

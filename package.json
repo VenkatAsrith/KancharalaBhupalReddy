@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/postbuild-seo.mjs",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
     "cf:dry-run": "npm run build && npx wrangler deploy --dry-run",

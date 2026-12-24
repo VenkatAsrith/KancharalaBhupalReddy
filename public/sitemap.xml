@@ -5,7 +5,7 @@
 >
   <url>
     <loc>https://kancharlabhupalreddy.in/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -37,17 +37,40 @@
       <image:title>Kancharla Bhupal Reddy Greeting K. Chandrashekar Rao on Stage in Nalgonda</image:title>
     </image:image>
   </url>
-  <url><loc>https://kancharlabhupalreddy.in/about</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/political-journey</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/development</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/videos</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/news</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/contact</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/disclaimer</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kancharlabhupalreddy.in/developer</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/about</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/political-journey</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/development</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/videos</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/news</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/contact</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://kancharlabhupalreddy.in/disclaimer</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url>
+    <loc>https://kancharlabhupalreddy.in/developer</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://kancharlabhupalreddy.in/images/developer/venkat-asrith-konam.png</image:loc>
+      <image:title>Venkat Asrith Konam — Full Stack MERN Application Developer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kancharlabhupalreddy.in/government-orders</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://kancharlabhupalreddy.in/images/documents/go-rt-no-244-page-1.jpg</image:loc>
+      <image:title>G.O.Rt.No.244 — Nalgonda Special Development Fund (10-08-2022)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kancharlabhupalreddy.in/images/documents/go-rt-no-762-page-1.jpg</image:loc>
+      <image:title>G.O.Rt.No.762 — AMRUT 2.0 Nalgonda Water &amp; Sewerage Package II (29-09-2023)</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://kancharlabhupalreddy.in/nalgonda</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -61,7 +84,7 @@
   </url>
   <url>
     <loc>https://kancharlabhupalreddy.in/gallery</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>

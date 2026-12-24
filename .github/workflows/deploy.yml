@@ -44,20 +44,21 @@ jobs:
       - name: Build production bundle
         run: npm run build
 
-      - name: Verify built XML, LLM feeds & SPA entry
+      - name: Verify built SEO HTML, XML, JSON & LLM feeds
         run: |
           python3 -c "
-          import os, xml.etree.ElementTree as ET
+          import json, os, xml.etree.ElementTree as ET
           ET.parse('dist/sitemap.xml')
           ET.parse('dist/kancharla-bhupal-reddy.xml')
-          for p in ['dist/index.html', 'dist/robots.txt', 'dist/llms.txt', 'dist/llms-full.txt']:
+          json.load(open('dist/profile.json', encoding='utf-8'))
+          for p in ['dist/index.html', 'dist/about.html', 'dist/development.html', 'dist/government-orders.html', 'dist/nalgonda.html', 'dist/gallery.html', 'dist/developer.html', 'dist/robots.txt', 'dist/llms.txt', 'dist/llms-full.txt']:
               assert os.path.isfile(p) and os.path.getsize(p) > 0, f'Missing or empty: {p}'
           assert not os.path.exists('dist/_redirects'), 'dist/_redirects causes Cloudflare error 100324 with SPA mode'
-          print('Verified dist/ SPA entry, XML files, and LLM context feeds.')
+          print('Verified dist/ pre-rendered SEO HTML pages, JSON, XML files, and LLM context feeds.')
           "
 
       - name: Wrangler deployment dry-run
-        run: npx wrangler deploy --dry-run
+        run: npx wrangler deploy --config wrangler.jsonc --dry-run
 
       - name: Verify Cloudflare CI secrets
         if: ${{ inputs.dry_run != true }}
@@ -76,3 +77,16 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy --config wrangler.jsonc
+
+      - name: Write deployment summary
+        if: ${{ always() }}
+        run: |
+          {
+            echo "## Cloudflare Workers Deployment"
+            echo "- Worker: \`kancharalabhupalreddy\`"
+            echo "- Domain: https://kancharlabhupalreddy.in"
+            echo "- Sitemap: https://kancharlabhupalreddy.in/sitemap.xml"
+            echo "- LLM Index: https://kancharlabhupalreddy.in/llms.txt"
+            echo "- Dry Run Only: \`${{ inputs.dry_run }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

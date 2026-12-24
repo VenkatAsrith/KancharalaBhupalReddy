@@ -21,8 +21,10 @@ export function NalgondaPage() {
       <SeoHead
         titleEn="Nalgonda Assembly Constituency (#92) — Mandals, Heritage & Infrastructure"
         titleTe="నల్లగొండ అసెంబ్లీ నియోజకవర్గం (#92) — మండలాలు, వారసత్వం & అభివృద్ధి"
-        descriptionEn="Profile of Nalgonda Assembly Constituency (#92) covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals, Panagal heritage, education, healthcare, and connectivity."
-        descriptionTe="నల్లగొండ అసెంబ్లీ నియోజకవర్గం (#92) లోని నల్లగొండ, తిప్పర్తి, కనగల్ మరియు మాడుగులపల్లి మండలాలు, పానగల్ వారసత్వం, విద్య, వైద్యం మరియు మౌలిక వసతుల సమగ్ర సమాచారం."
+        descriptionEn="Detailed profile of Nalgonda Assembly Constituency (#92) covering Nalgonda, Thipparthy, Kanagal, and Madgulapally mandals, Nalgonda Municipality (48 wards), Panagal Chaya Someswara & Pachala Someswara temples, Udaya Samudram, education, healthcare, and connectivity."
+        descriptionTe="నల్లగొండ అసెంబ్లీ నియోజకవర్గం (#92) లోని నల్లగొండ, తిప్పర్తి, కనగల్ మరియు మాడుగులపల్లి మండలాలు, పానగల్ ఛాయా సోమేశ్వర ఆలయం, ఉదయ సముద్రం, విద్య, వైద్యం మరియు మౌలిక వసతుల సమగ్ర సమాచారం."
+        keywordsEn="Nalgonda Assembly Constituency 92, Nalgonda Thipparthy Kanagal Madgulapally Mandals, Nalgonda Municipality 48 wards, Panagal Chaya Someswara Temple, Udaya Samudram Nalgonda, Kancharla Bhupal Reddy Nalgonda"
+        keywordsTe="నల్లగొండ అసెంబ్లీ నియోజకవర్గం, నల్లగొండ తిప్పర్తి కనగల్ మాడుగులపల్లి మండలాలు, పానగల్ ఛాయా సోమేశ్వర ఆలయం, ఉదయ సముద్రం నల్లగొండ"
         path="/nalgonda"
       />
 
